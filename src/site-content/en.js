@@ -8,6 +8,7 @@ const en = {
     about: "About",
     cases: "Cases",
     blog: "Blog",
+    faq: "FAQ",
     contact: "Contact"
   },
   cta: {
@@ -630,9 +631,65 @@ const en = {
       },
       posts: {
         eyebrow: "Latest posts",
-        title: "The first article set is designed around the weakest points in most launch systems.",
-        body: "Creative testing, landing alignment, and multi-geo rollout sequencing are the topics buyers usually need before they are ready to buy execution.",
+        title: "A working library on TikTok creative, paid distribution, commerce, and bilingual rollout.",
+        body: "Each article turns one messy TikTok growth problem into a concrete commercial framework — from hook testing and UGC briefs to Spark Ads, TikTok Shop, whitelisting, and EN/RU expansion.",
         items: [
+          {
+            key: "sparkAdsGuide",
+            category: "Paid Media",
+            title: "Spark Ads complete guide for 2026",
+            excerpt: "Setup, creator authorization, audience structure, and conversion optimization.",
+            readTime: "9 min read"
+          },
+          {
+            key: "ugcVsBrand",
+            category: "Creative",
+            title: "UGC vs branded content: which converts better on TikTok",
+            excerpt: "Why native creator format usually outperforms brand production on cold acquisition.",
+            readTime: "7 min read"
+          },
+          {
+            key: "shopLaunchStrategy",
+            category: "Commerce",
+            title: "TikTok Shop launch in 30 days: a strategy for DTC brands",
+            excerpt: "Creator coordination, offer framing, live commerce, and conversion sequencing.",
+            readTime: "8 min read"
+          },
+          {
+            key: "creatorWhitelisting",
+            category: "Paid Media",
+            title: "Creator whitelisting on TikTok: what it is and why it matters",
+            excerpt: "Authorization flow, when to use it, and how it becomes controlled paid distribution.",
+            readTime: "7 min read"
+          },
+          {
+            key: "bilingualStrategy",
+            category: "Localization",
+            title: "EN/RU bilingual TikTok: reaching two markets at once",
+            excerpt: "Reach English and Russian-speaking audiences without splitting budget or message.",
+            readTime: "8 min read"
+          },
+          {
+            key: "algorithm2026",
+            category: "Strategy",
+            title: "TikTok algorithm 2026: what brands need to know",
+            excerpt: "How distribution, interest graphs, and commercial intent signals have shifted.",
+            readTime: "8 min read"
+          },
+          {
+            key: "ugcBriefGuide",
+            category: "Production",
+            title: "How to write a UGC brief that creators actually follow",
+            excerpt: "Hook categories, proof-sequence structure, and CTA logic for commercial creative.",
+            readTime: "8 min read"
+          },
+          {
+            key: "tiktokVsReels",
+            category: "Strategy",
+            title: "TikTok vs Instagram Reels for brand awareness in 2026",
+            excerpt: "Algorithm, audience intent, and where each platform earns its place in a media plan.",
+            readTime: "7 min read"
+          },
           {
             key: "creativeTesting",
             category: "Testing",
@@ -721,6 +778,82 @@ const en = {
             a: "No. The model supports focused launch windows and recurring multi-geo growth work once the first system is proven."
           }
         ]
+      }
+    },
+    faq: {
+      seo: {
+        title: "TikTok Agency FAQ | Buzztm Growth Systems",
+        description: "Frequently asked questions about Buzztm's TikTok agency services: pricing, timelines, UGC production, Spark Ads, bilingual rollout, and how to get started.",
+        ogTitle: "TikTok Agency FAQ | Buzztm",
+        ogDescription: "Answers to common questions about Buzztm's TikTok growth services, pricing, timelines, and results.",
+        keywords: "tiktok agency faq, buzztm faq, tiktok marketing agency questions, ugc production agency faq"
+      },
+      intro: {
+        eyebrow: "Frequently asked questions",
+        title: "TikTok agency FAQ",
+        body: "Answers to the most common questions about Buzztm's services, timelines, pricing approach, and what to expect from a TikTok growth engagement.",
+        actions: [
+          { page: "contact", label: "Talk to Buzztm" },
+          { page: "services", label: "Review services" }
+        ],
+        metrics: [
+          { value: "EN / RU", label: "Bilingual launch capability" },
+          { value: "4 GEO", label: "Europe, CIS, GCC, MENA" },
+          { value: "13 services", label: "From signal testing to TikTok Shop" }
+        ]
+      },
+      groups: [
+        {
+          eyebrow: "Services and scope",
+          title: "What Buzztm does and how it works",
+          items: [
+            { q: "What does Buzztm actually do?", a: "Buzztm is a TikTok growth systems and launch execution partner. The core offer combines signal testing, UGC production, Spark Ads operations, creator whitelisting, and bilingual EN/RU rollout into a commercial-outcome-focused system for DTC brands and e-commerce companies." },
+            { q: "Do you work with brands outside of Europe and CIS?", a: "Yes. Buzztm works across Europe, CIS, GCC, and MENA markets. The bilingual EN/RU capability is particularly relevant for brands serving multiple markets simultaneously. Geographic scope is discussed during the initial intake conversation." },
+            { q: "Do you produce the UGC in-house or source external creators?", a: "Buzztm works with an external creator network. Creator sourcing, briefing, direction, editing, and asset delivery are all handled by Buzztm as part of the UGC production service. Brands do not need to source or manage creators directly." },
+            { q: "What is creator whitelisting and is it included?", a: "Creator whitelisting is the process of authorizing creator posts to run as Spark Ads from the creator's own account, preserving the native feel and social proof. It is available as a standalone service or bundled into production and paid media scopes. See the Creator Whitelisting and Seeding service for details." },
+            { q: "Do you manage paid TikTok ads directly?", a: "Yes. Spark Ads operations, campaign structure, audience targeting, and bid optimization are all available as part of the managed service. Brands can either grant Buzztm access to their existing ad account or operate through a managed account structure." }
+          ]
+        },
+        {
+          eyebrow: "Timelines and results",
+          title: "What to expect and when",
+          items: [
+            { q: "How long does it take to launch a first campaign?", a: "For most brands starting with the Signal Sprint or Launch Burst service, the first creative assets are live within 2–4 weeks of project start. Complex multi-geo launches take longer because creator sourcing and landing page localization run in parallel." },
+            { q: "What results should a brand expect in the first 90 days?", a: "Results depend on the starting point, the product category, and the offer. Brands entering TikTok for the first time should expect the first 30 days to produce validated hook data and initial creative performance signals. Conversion and CPA targets become more meaningful in days 30–90 as the algorithm learns and creative is refreshed based on early signal." },
+            { q: "Can you run TikTok campaigns in Russian?", a: "Yes. Buzztm has native Russian-language capability across creator briefing, content production, landing page localization, and campaign targeting. EN/RU bilingual launches — where both language markets are activated simultaneously — are one of the core differentiators of the Buzztm stack." }
+          ]
+        },
+        {
+          eyebrow: "Pricing and getting started",
+          title: "Budget and next steps",
+          items: [
+            { q: "What is the minimum budget to work with Buzztm?", a: "Budget requirements depend on which service fits the brand's current stage. Signal Sprint is designed for brands that want to validate hooks and commercial fit before committing to larger production runs. Contact the team for scope-specific guidance." },
+            { q: "How do I get started?", a: "The contact page is the right starting point. Share the brand's current TikTok situation, the category, and what the next 90 days need to produce. The team will respond with a clear read on which service fits the stage and what the onboarding looks like." }
+          ]
+        }
+      ],
+      faq: {
+        eyebrow: "FAQ",
+        title: "Common questions about Buzztm",
+        body: "Grouped by scope, timelines, and getting started.",
+        items: [
+          { q: "What does Buzztm actually do?", a: "Buzztm is a TikTok growth systems and launch execution partner. The core offer combines signal testing, UGC production, Spark Ads operations, creator whitelisting, and bilingual EN/RU rollout into a commercial-outcome-focused system for DTC brands and e-commerce companies." },
+          { q: "Do you work with brands outside of Europe and CIS?", a: "Yes. Buzztm works across Europe, CIS, GCC, and MENA markets. The bilingual EN/RU capability is particularly relevant for brands serving multiple markets simultaneously. Geographic scope is discussed during the initial intake conversation." },
+          { q: "Do you produce the UGC in-house or source external creators?", a: "Buzztm works with an external creator network. Creator sourcing, briefing, direction, editing, and asset delivery are all handled by Buzztm as part of the UGC production service. Brands do not need to source or manage creators directly." },
+          { q: "What is creator whitelisting and is it included?", a: "Creator whitelisting is the process of authorizing creator posts to run as Spark Ads from the creator's own account, preserving the native feel and social proof. It is available as a standalone service or bundled into production and paid media scopes. See the Creator Whitelisting and Seeding service for details." },
+          { q: "Do you manage paid TikTok ads directly?", a: "Yes. Spark Ads operations, campaign structure, audience targeting, and bid optimization are all available as part of the managed service. Brands can either grant Buzztm access to their existing ad account or operate through a managed account structure." },
+          { q: "How long does it take to launch a first campaign?", a: "For most brands starting with the Signal Sprint or Launch Burst service, the first creative assets are live within 2–4 weeks of project start. Complex multi-geo launches take longer because creator sourcing and landing page localization run in parallel." },
+          { q: "What results should a brand expect in the first 90 days?", a: "Results depend on the starting point, the product category, and the offer. Brands entering TikTok for the first time should expect the first 30 days to produce validated hook data and initial creative performance signals. Conversion and CPA targets become more meaningful in days 30–90 as the algorithm learns and creative is refreshed based on early signal." },
+          { q: "Can you run TikTok campaigns in Russian?", a: "Yes. Buzztm has native Russian-language capability across creator briefing, content production, landing page localization, and campaign targeting. EN/RU bilingual launches — where both language markets are activated simultaneously — are one of the core differentiators of the Buzztm stack." },
+          { q: "What is the minimum budget to work with Buzztm?", a: "Budget requirements depend on which service fits the brand's current stage. Signal Sprint is designed for brands that want to validate hooks and commercial fit before committing to larger production runs. Contact the team for scope-specific guidance." },
+          { q: "How do I get started?", a: "The contact page is the right starting point. Share the brand's current TikTok situation, the category, and what the next 90 days need to produce. The team will respond with a clear read on which service fits the stage and what the onboarding looks like." }
+        ]
+      },
+      cta: {
+        eyebrow: "Still have questions?",
+        title: "The fastest answer is usually a scoped conversation.",
+        body: "Share the offer, target market, and timing on the contact page and we will give a clear read on fit.",
+        primary: "Go to contact"
       }
     }
   },
@@ -990,7 +1123,7 @@ const en = {
   blogPosts: {
     creativeTesting: {
       seo: {
-        title: "How to Test TikTok Creative Before You Waste Scale Budget | Buzztm Blog",
+        title: "How to Test TikTok Creative Before You Scale | Buzztm Blog",
         description:
           "A practical framework for testing TikTok creative hooks before scaling production or paid spend.",
         ogTitle: "How to Test TikTok Creative Before You Waste Scale Budget",
@@ -1044,7 +1177,7 @@ const en = {
     },
     landingSystems: {
       seo: {
-        title: "Why TikTok Landing Systems Fail After the Click | Buzztm Blog",
+        title: "Why TikTok Landing Systems Fail After Click | Buzztm Blog",
         description:
           "Why TikTok landing systems fail after the click and how to keep the page aligned with the ad promise.",
         ogTitle: "Why TikTok Landing Systems Fail After the Click",
@@ -1098,7 +1231,7 @@ const en = {
     },
     launchSequencing: {
       seo: {
-        title: "What a Multi-Geo TikTok Rollout Should Look Like | Buzztm Blog",
+        title: "What a Multi-Geo TikTok Rollout Looks Like | Buzztm Blog",
         description:
           "A practical framework for turning one winning TikTok launch pattern into a cleaner multi-geo rollout sequence.",
         ogTitle: "What a Multi-Geo TikTok Rollout Should Look Like",
@@ -1149,6 +1282,757 @@ const en = {
         body: "Use the service page when the first market is proven and the next challenge is adapting the system without losing the signal.",
         primary: "View Multi-Geo Scale"
       }
+    },
+    ugcVsBrand: {
+      seo: {
+        title: "UGC vs Branded Content on TikTok | Buzztm Blog",
+        description: "UGC vs branded content on TikTok — which format drives more conversions, lower CPAs, and stronger recall for DTC brands in 2026, and how to combine them.",
+        ogTitle: "UGC vs Branded Content: Which Converts Better on TikTok",
+        ogDescription: "UGC vs branded content on TikTok — which format drives more conversions and lower CPAs for DTC brands.",
+        keywords: "ugc vs branded content tiktok, tiktok ugc conversion, user generated content tiktok ads, tiktok creative performance"
+      },
+      meta: { category: "Creative", readTime: "8 min read", published: "2026-05-16" },
+      title: "UGC vs branded content: which converts better on TikTok",
+      lede: "Most brands assume branded content signals quality. Most TikTok performance data suggests the opposite on cold acquisition. Here is how to think about the choice before production budget is committed.",
+      sections: [
+        {
+          title: "The core difference between UGC and branded content on TikTok",
+          paragraphs: [
+            "Branded content carries the visual language of a company: graded color, brand lower-thirds, agency-grade lighting, and a recognizable production polish. On a feed-first platform, viewers classify that polish as an advertisement within the first second and the thumb keeps moving.",
+            "User-generated content carries the visual language of a person: vertical framing, available light, a real voice, and a structure that looks like something a creator would have posted anyway. The algorithm and the viewer both treat it as organic until it proves otherwise.",
+            "This is not a debate about taste or craft. It is a question of which visual code the TikTok audience has been trained to engage with inside the feed environment, and the trained response on cold traffic favors the native code."
+          ]
+        },
+        {
+          title: "Why UGC usually wins on cold acquisition",
+          paragraphs: [
+            "On cold traffic the first job of any creative is simply not to be skipped. Native creator format holds attention longer because it does not fire the 'this is an ad' pattern-match in the opening frames, which is exactly where most branded creative loses the audience it paid to reach.",
+            "There is also a trust mechanic. A claim delivered by what looks like a real person testing a product reads as evidence; the same claim delivered through a glossy brand film reads as marketing. Cold audiences discount marketing and over-weight evidence, so the format itself changes how the message is received before a single word lands.",
+            "The practical result across most DTC categories is a lower effective cost per qualified action when the acquisition layer is built on UGC rather than brand-produced film, even when the underlying offer and landing page are identical."
+          ],
+          bullets: [
+            "UGC: stronger 3-second hook retention on cold audiences",
+            "UGC: claims read as evidence rather than marketing",
+            "Brand: stronger on warm audiences and premium-coded categories",
+            "The decision is a function of funnel stage, not production taste"
+          ]
+        },
+        {
+          title: "Where branded content is still necessary",
+          paragraphs: [
+            "There are categories where UGC alone underperforms: complex or technical products that need controlled demonstration, regulated niches where claims must be precise, and premium positioning where the brand's visual code is itself the proof of quality.",
+            "Branded content also does work that UGC structurally cannot: it sets the aesthetic anchor a category challenger uses to look bigger than it is, and it carries the consistency that retargeting and brand campaigns rely on once the audience is already warm.",
+            "The mistake is treating this as binary. The strongest systems use UGC as the acquisition engine and branded assets as the trust and retention layer, with both pointing at the same offer."
+          ]
+        },
+        {
+          title: "How to combine both formats in one system",
+          paragraphs: [
+            "A working model looks like this: UGC tests and scales hooks on cold audiences, while branded content holds positioning on warm segments and retargeting. Each format is deployed where its strength is, not where it is cheaper to produce.",
+            "Both formats must lead to the same landing page with the same promise. The single fastest way to waste either format is to let the page break the story the ad just told; format choice never recovers a broken click path."
+          ],
+          bullets: [
+            "Cold prospecting: UGC-led, high hook variation, fast kill cycle",
+            "Warm + retargeting: branded-led, consistent positioning",
+            "Shared: one offer, one landing promise, one measurement frame"
+          ]
+        },
+        {
+          title: "Reading the data without fooling yourself",
+          paragraphs: [
+            "View-through and engagement rates flatter branded content because polished film earns passive watching. Those metrics do not pay for acquisition. Hold both formats to the same downstream event — add to cart, qualified lead, purchase — and the comparison usually inverts.",
+            "Test format as a variable in isolation. Same offer, same audience, same landing, only the creative code changes. Anything less and you are measuring offer strength or targeting luck, not the format question you set out to answer."
+          ]
+        },
+        {
+          title: "What this means for production budget",
+          paragraphs: [
+            "Do not pay for expensive production where the job is to clear a cold feed filter, and do not cut brand assets where the brand code is what closes the sale. Allocate budget by the job each asset does in the funnel rather than by the habit of 'let's shoot something premium just in case'.",
+            "For most DTC brands, that means a high-volume, low-cost UGC engine for prospecting and a smaller, deliberate set of branded assets for warm audiences — a portfolio, not a religious commitment to one format."
+          ]
+        },
+        {
+          title: "The CPA gap is real but conditional",
+          paragraphs: [
+            "When brands report that UGC drives a materially lower cost per acquisition, the honest version of that statement has conditions attached. The gap is largest on cold prospecting against audiences with no prior brand exposure, in categories where the product benefits from being shown in use, and at price points where the buyer needs reassurance rather than aspiration.",
+            "The gap narrows or reverses where the audience is already warm, where the product is aspirational and the brand code is the value, or where the category is trust-sensitive enough that an obviously amateur production reads as a risk signal rather than an authenticity signal. Stating the CPA advantage without those conditions is how teams over-rotate into UGC and then quietly underperform on the segments where it was never the right tool.",
+            "The disciplined move is to treat the CPA advantage as a hypothesis to be confirmed per category and per funnel stage, not as a platform-wide law. The brands that win with UGC are not the ones that believe in it hardest; they are the ones that measured where it actually delivers the gap and stopped using it where it did not."
+          ]
+        },
+        {
+          title: "A practical production split for most DTC brands",
+          paragraphs: [
+            "For a typical DTC brand the workable split is a high-volume, low-cost UGC engine carrying the majority of prospecting impressions, plus a deliberate, smaller library of branded assets that carries warm audiences, retargeting, and any moment where the brand needs to look like a category leader rather than a feed native.",
+            "Volume matters more on the UGC side because the format fatigues faster and because the entire point is to test angles cheaply. Polish matters more on the branded side because the job is consistency and positioning, not stopping power. Budget allocated by that logic — cheap and many for discovery, refined and few for reinforcement — outperforms an even split almost every time."
+          ]
+        },
+        {
+          title: "The short version",
+          paragraphs: [
+            "On cold acquisition in TikTok, UGC almost always wins on cost per conversion. Branded content earns its keep higher in the funnel where trust and positioning matter more than raw stopping power.",
+            "A strong system is not a winner of the format debate. It is the disciplined allocation of each format to the place in the funnel where it actually earns its budget."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Need this in execution form", title: "UGC Production for TikTok Ads turns this into a managed creator pipeline.", body: "Use the service page when the team needs ad-ready creator content built around commercial angles instead of guesswork.", primary: "View UGC Production" }
+    },
+    shopLaunchStrategy: {
+      seo: {
+        title: "TikTok Shop Launch in 30 Days: DTC Strategy | Buzztm Blog",
+        description: "A 30-day TikTok Shop launch strategy for DTC brands: creator coordination, offer framing, live commerce, and conversion-focused campaign sequencing.",
+        ogTitle: "TikTok Shop Launch in 30 Days: A Strategy for DTC Brands",
+        ogDescription: "A 30-day TikTok Shop launch strategy: creator coordination, offer framing, live commerce, and conversion sequencing.",
+        keywords: "tiktok shop launch strategy, tiktok shop for brands, tiktok commerce 2026, tiktok shop dtc"
+      },
+      meta: { category: "Commerce", readTime: "9 min read", published: "2026-05-16" },
+      title: "TikTok Shop launch in 30 days: a strategy for DTC brands",
+      lede: "TikTok Shop rewards brands that treat the launch as a coordinated commercial system rather than switching on another storefront. Here is a 30-day sequence built around conversion, not setup checklists.",
+      sections: [
+        {
+          title: "Week 1: offer, catalog, and the trust foundation",
+          paragraphs: [
+            "Launches fail on the offer, not the platform. Before any content exists, lock the hero product, the entry price, and the concrete reason to buy now rather than later. A vague offer makes every downstream creative work harder than it should.",
+            "Catalog, shipping, and returns must be configured so the first buyers do not have a negative experience that kills early signal. TikTok Shop weights early conversion and review behavior heavily; a rough first week is expensive to recover from.",
+            "The trust layer — reviews, guarantees, a clear FAQ, shipping expectations — is part of the launch, not a polish task for later. Cold TikTok buyers convert on perceived risk reduction more than on persuasion."
+          ],
+          bullets: [
+            "Hero product and entry offer locked",
+            "Catalog, pricing, logistics configured",
+            "Baseline trust layer: reviews, guarantee, FAQ"
+          ]
+        },
+        {
+          title: "Week 2: creator coordination and assets",
+          paragraphs: [
+            "TikTok Shop lives on creator content. Week two builds the creator pool, the briefs, and a content plan designed for Shop conversion rather than generic awareness. The brief difference matters: a Shop creative needs a product-specific call to action and a visible path to purchase, not a brand mood piece.",
+            "Spark Ads authorization and whitelisting must be built into the creator brief from the start. Authorization is the single most common reason launch windows slip — creators who are not told about it in advance are slow to provide codes, and a one-week delay on a 30-day plan is a third of the launch gone."
+          ]
+        },
+        {
+          title: "Week 3: hook testing and live commerce",
+          paragraphs: [
+            "Before scale budget, run a hook matrix across organic and a small paid spend to see which angle pulls genuine purchase intent rather than passive views. Four to six angles is usually enough to find the one or two worth amplifying.",
+            "Live commerce is tested as its own channel: a schedule, a host, an offer designed for the live moment, and a clear upsell path. Live is not a repurposed organic post; it is a different format with different pacing and a different conversion mechanic, and it deserves its own small test before it gets calendar weight."
+          ],
+          bullets: [
+            "Hook matrix: 4–6 angles judged on purchase signal",
+            "First live sessions with a live-specific offer",
+            "Selection of what graduates into paid scale"
+          ]
+        },
+        {
+          title: "Week 4: scale what works",
+          paragraphs: [
+            "In week four budget moves into the creative-plus-offer-plus-page combinations that showed a clean purchase signal in week three. This is the point where the system stops exploring and starts compounding.",
+            "Optimization is set to the purchase or initiate-checkout event depending on conversion volume, not to traffic by default. Traffic objectives are the path of least resistance in the ad manager and the most common reason a technically 'successful' launch produces no orders."
+          ]
+        },
+        {
+          title: "The metrics that actually decide the launch",
+          paragraphs: [
+            "Views and followers do not pay for the launch. The metrics that decide it are conversion to purchase, three-second hook retention, and cost per order against the target payback window. Everything else is diagnostic at best and vanity at worst.",
+            "Purchase signal beats impression volume. A narrow stream that buys is a launch; a wide stream that does not is a content exercise. Judge the first 30 days on whether a repeatable buying motion exists, not on reach."
+          ]
+        },
+        {
+          title: "The most common launch mistake",
+          paragraphs: [
+            "The most common failure is switching Shop on and waiting for traffic to arrive. Shop is a commercial system: offer, creators, paid, and live have to move together on the same calendar, with the same offer, pointed at the same conversion path.",
+            "Brands that treat the first 30 days as a coordinated sequence leave the month with a working model. Brands that treat it as a setup task leave with a backlog of untested hypotheses and a storefront nobody found."
+          ]
+        },
+        {
+          title: "Pricing and the offer architecture that survives cold traffic",
+          paragraphs: [
+            "Cold TikTok Shop traffic converts on a different logic than a warm site visitor. The entry offer has to lower perceived risk before it tries to maximize basket size: a clear hero SKU, an unambiguous reason to act now, and a guarantee or returns posture that removes the 'what if it is bad' objection in the first encounter.",
+            "Bundles and upsells belong after the first conversion is proven, not in the launch offer. Brands that lead with a complex price ladder on cold Shop traffic usually see the same failure pattern: strong views, weak first purchase, and a launch that never builds the early conversion velocity TikTok Shop ranking rewards.",
+            "Architect the offer in layers: a low-risk entry that gets the first order, a natural second purchase that raises value once trust exists, and the full ladder reserved for the audience that has already bought. The launch month is about proving the entry layer works, not about extracting maximum margin from a stranger."
+          ]
+        },
+        {
+          title: "Common 30-day launch failure patterns",
+          paragraphs: [
+            "Three patterns account for most failed TikTok Shop launches. The first is the authorization stall, where creator content is ready but Spark Ads cannot run because authorization was never briefed, and a week or more of the launch evaporates on an administrative gap.",
+            "The second is the objective trap, where the campaign is optimized for traffic or reach because that is the path of least resistance, and the launch produces impressive top-line numbers and almost no orders. The third is the no-proving-ground pattern, where budget scales before any hook has been validated and the brand simply buys reach for creative that was never tested for purchase intent.",
+            "All three are preventable with sequencing discipline. The 30-day plan is not a content calendar; it is a risk-removal order of operations, and the brands that respect that order leave the month with a model instead of a postmortem."
+          ]
+        },
+        {
+          title: "What 'done' looks like at day 30",
+          paragraphs: [
+            "A successful 30-day launch does not mean a viral moment. It means a documented, repeatable buying motion: a known winning angle, a creator process that produces it, a paid structure that scales it, and a payback figure the brand can plan against.",
+            "From there, the next 30 days are about widening the winning motion and adding markets — not rediscovering what works, which is exactly the compounding the first month was designed to set up."
+          ]
+        }
+      ],
+      cta: { eyebrow: "From plan to launch", title: "TikTok Shop Launch Campaigns is built to run this 30-day sequence.", body: "Use the service page when the offer is ready and the launch window needs coordinated creator, content, and commerce execution.", primary: "View TikTok Shop Launch" }
+    },
+    sparkAdsGuide: {
+      seo: {
+        title: "Spark Ads Complete Guide 2026 | Buzztm Blog",
+        description: "Complete Spark Ads guide for 2026: how to set up, select creator assets, structure audiences, and optimize for conversion rather than reach.",
+        ogTitle: "Spark Ads Complete Guide 2026 | Buzztm",
+        ogDescription: "Complete Spark Ads guide 2026: setup, creator asset selection, audience structure, and conversion optimization.",
+        keywords: "tiktok spark ads guide 2026, spark ads setup, tiktok spark ads strategy, tiktok creator amplification"
+      },
+      meta: { category: "Paid Media", readTime: "10 min read", published: "2026-05-16" },
+      title: "Spark Ads complete guide for 2026",
+      lede: "Spark Ads let you run creator content as paid media without losing the native feel that makes TikTok creative work. This guide covers setup, asset selection, audience structure, and optimization logic for 2026.",
+      sections: [
+        {
+          title: "What Spark Ads actually are and why they outperform dark posts",
+          paragraphs: [
+            "Spark Ads use an existing TikTok post — either from your own account or from a creator who has granted permission — as the ad creative. The post runs as a paid placement but retains its organic social proof: real comment counts, real likes, real shares. That social proof is visible to the viewer and functions as a trust signal that dark-post creative cannot replicate.",
+            "For brands running creator content as paid media this distinction matters. A dark post with the same creative as an organic post that has 2,000 comments will typically underperform the Spark version of that same post, because the viewer sees zero social proof on the dark version. The creative is identical; the trust context is not, and on cold traffic the trust context is often the difference between a scroll and a stop."
+          ]
+        },
+        {
+          title: "How to set up Spark Ads: the authorization flow",
+          paragraphs: [
+            "Spark Ads require creator authorization before the post can be used as a paid creative. There are two authorization paths, and which one applies changes the operational planning."
+          ],
+          bullets: [
+            "Creator-authorized posts: the creator generates an authorization code in their TikTok settings and provides it to the brand. The code links the specific post to the brand's ad account. Authorization windows are typically 30–90 days and must be renewed for ongoing campaigns.",
+            "Own-account posts: posts from a business account the brand controls directly can be boosted via Spark Ads without creator authorization. This is the simplest path for brands running their own organic content."
+          ]
+        },
+        {
+          title: "Why the authorization flow breaks partnerships",
+          paragraphs: [
+            "The authorization flow is where many brand-creator partnerships stall. Creators who are not briefed on this requirement in advance are slow to provide codes, and a delay here pushes the entire launch window. Building the authorization request, the expected window, and the renewal expectation into the creator brief from the start eliminates that delay.",
+            "Treat authorization as a contractual deliverable in the creator agreement, not a casual ask after the content is live. The brands that run Spark Ads smoothly are the ones that made authorization a line item before a single video was shot."
+          ]
+        },
+        {
+          title: "Selecting the right posts to boost",
+          paragraphs: [
+            "Not every creator post deserves Spark Ads budget. Selection should combine early organic signals with commercial structure. A post getting good watch time but with no coherent call to action will produce traffic without conversion. A post with a clear CTA but weak organic engagement may have creative problems that paid amplification cannot fix.",
+            "When none of the organic posts meet the criteria, the problem is upstream — brief quality, hook selection, or creator fit — and more Spark Ads budget will not resolve it. Spark Ads amplify what already works; they do not repair what does not."
+          ],
+          bullets: [
+            "Hook retention above 30 percent at the three-second mark in organic distribution",
+            "A clear commercial claim that matches the landing page promise",
+            "A specific CTA — 'shop the link in bio' is weaker than a product-specific prompt",
+            "Comment activity suggesting genuine purchase interest, not just entertainment"
+          ]
+        },
+        {
+          title: "Audience structure for Spark Ads campaigns",
+          paragraphs: [
+            "Spark Ads run inside TikTok Ads Manager with the same targeting options as regular paid campaigns. The audience structure should reflect where the organic post sits in the commercial funnel rather than a one-size template."
+          ],
+          bullets: [
+            "Cold acquisition: broad interest or behavioral segments; avoid over-narrowing at launch so the algorithm can find intent",
+            "Layer lookalikes from customer data after week one, once the algorithm has learned from real converters",
+            "Keep campaign budget optimization at ad-set level rather than forcing manual creator allocation early",
+            "Retargeting: 50%+ video viewers of the organic posts, pixel visitors and add-to-cart, TikTok Shop interaction audiences if Shop is active"
+          ]
+        },
+        {
+          title: "Optimization settings that change performance",
+          paragraphs: [
+            "Most brands run Spark Ads on a reach or traffic objective because it is the path of least resistance. For DTC brands where the goal is purchases, conversion optimization consistently outperforms traffic objectives — even though the initial CPM is higher and the learning period is longer.",
+            "Set the optimization event to complete payment or initiate checkout depending on conversion volume. Complete-payment optimization needs roughly 50 conversion events per ad set per week to learn effectively; below that threshold, initiate checkout is the better proxy while the campaign builds momentum.",
+            "Creative fatigue on Spark Ads appears faster than on dark-post creative because the organic post has a fixed engagement count that grows more slowly as paid impression volume scales. Monitor frequency closely and plan creator content refresh cycles so the ad set does not exhaust its audience faster than the pipeline can replace it."
+          ]
+        },
+        {
+          title: "Budgeting and the learning phase reality",
+          paragraphs: [
+            "Spark Ads do not escape the conversion algorithm's learning requirements. An ad set optimizing for complete payment needs enough weekly conversion volume to exit learning and stabilize; starve it with too little budget across too many creators and it never learns, which reads as 'Spark Ads do not work' when the real cause is fragmented spend.",
+            "The practical rule is to concentrate budget on fewer authorized posts long enough for the algorithm to learn, then expand once a creative has proven it can convert at a stable cost. Spreading a small budget thin across many creators on day one is the most common self-inflicted Spark Ads failure.",
+            "Plan the budget around the learning threshold first and the creative variety second. Variety matters, but variety without enough volume per variant just produces a lot of ad sets that never leave learning."
+          ]
+        },
+        {
+          title: "Measuring Spark Ads honestly",
+          paragraphs: [
+            "The visible social proof on a Spark Ad makes engagement metrics look strong, which tempts teams to judge performance on comments and likes. Those are inputs, not outcomes. Judge Spark Ads on the same downstream event as every other paid channel: cost per qualified action against the target payback.",
+            "Watch frequency and the social-proof growth rate together. Because the organic engagement count grows slower than paid impressions, a Spark Ad's trust advantage decays as it scales, so the refresh decision should be driven by frequency and efficiency, not by how the creative still feels in review."
+          ]
+        },
+        {
+          title: "A practical 2026 Spark Ads operating rhythm",
+          paragraphs: [
+            "Run a weekly cycle: review hook retention and downstream conversion by post, retire fatigued creatives before frequency damages efficiency, authorize and stage the next batch of creator posts, and rebalance budget toward the combinations with the cleanest purchase signal.",
+            "The brands that win with Spark Ads in 2026 are not the ones with the biggest budgets. They are the ones with the shortest loop between organic signal, authorization, paid amplification, and the decision to refresh."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Want this built and managed", title: "TikTok Spark Ads Operations handles setup, creator authorization, and live optimization.", body: "Use the service page when Spark Ads need to run as managed paid distribution instead of a self-served experiment.", primary: "View Spark Ads Operations" }
+    },
+    bilingualStrategy: {
+      seo: {
+        title: "EN/RU Bilingual TikTok: Two Markets at Once | Buzztm Blog",
+        description: "EN/RU bilingual TikTok: reach English and Russian-speaking audiences at once without splitting budget or diluting the message.",
+        ogTitle: "EN/RU Bilingual TikTok: Reaching Two Markets at Once",
+        ogDescription: "How to run an EN/RU bilingual TikTok strategy that reaches both markets without splitting budget or diluting message.",
+        keywords: "bilingual tiktok strategy, en ru tiktok marketing, tiktok russian market, tiktok cis launch, multilingual tiktok"
+      },
+      meta: { category: "Localization", readTime: "8 min read", published: "2026-05-16" },
+      title: "EN/RU bilingual TikTok: reaching two markets at once",
+      lede: "Bilingual launches break when they are run as two separate projects. A better approach keeps one system and adapts only what genuinely changes conversion between an English and a Russian-speaking audience.",
+      sections: [
+        {
+          title: "Why translation is not localization",
+          paragraphs: [
+            "Translation changes the language. Localization changes the persuasion logic. The hook, the proof framing, the objections, and the CTA tone all differ between an English and a Russian-speaking audience even when the product is identical.",
+            "A literal translation of an English hook into Russian almost always loses force, because the cultural buying code is different: what reads as confident and direct in one market reads as aggressive or hollow in the other. The job is not to say the same words in another language; it is to make the same commercial point land in a different persuasion environment."
+          ]
+        },
+        {
+          title: "What stays the same and what adapts",
+          paragraphs: [
+            "The core of the system stays constant: the offer hierarchy, the qualification logic, the signal-review rhythm, and the broad launch sequence. These are commercial mechanics and they do not change because the audience reads in a different language.",
+            "What adapts is the market-facing layer: the language itself, the way proof is framed, the creative nuance, and sometimes the sales path. Treating the constant layer as constant is what makes bilingual rollout efficient instead of doubling the work."
+          ],
+          bullets: [
+            "Keep the proven operating model",
+            "Adapt message, proof framing, and CTA tone per market",
+            "Re-test only the layers most likely to move conversion"
+          ]
+        },
+        {
+          title: "How to avoid splitting the creative budget",
+          paragraphs: [
+            "Splitting the budget evenly across two languages usually produces two underpowered campaigns. The stronger model: one proven angle is scaled, the second language receives an adapted version of the winner rather than a separate from-scratch search.",
+            "One market becomes the proving ground first. It is where you learn which promise, proof, and page structure create commercial signal. The second language then inherits that learning instead of paying to relearn it, which is the entire efficiency argument for a bilingual system over two parallel campaigns."
+          ]
+        },
+        {
+          title: "When EN and RU should run in parallel",
+          paragraphs: [
+            "Parallel rollout is justified when the product already sells in both markets and the question is scale, not validation. At that point sequencing only slows compounding.",
+            "If neither market is proven, parallel launch becomes simultaneous guessing in two places, which doubles the cost of being wrong. Sequence first, parallelize once the model is validated."
+          ]
+        },
+        {
+          title: "Operational structure for a bilingual team",
+          paragraphs: [
+            "A bilingual launch needs a single owner of the commercial brief and the measurement frame, with localized execution underneath. If each language has its own strategy owner, the two campaigns drift apart and the shared learning that justified the bilingual approach is lost.",
+            "Creator sourcing is the part that genuinely doubles: native-feeling creator content rarely survives translation, so the creator layer is built per language even when the strategy layer is shared. Plan the creator pipeline as the duplicated cost and the strategy as the shared asset."
+          ]
+        },
+        {
+          title: "Measuring two markets without confusing yourself",
+          paragraphs: [
+            "Keep one measurement frame across both languages so performance is comparable, but read it per market. A combined number hides which language is carrying the result and which is being subsidized by the other.",
+            "When the markets diverge, resist the urge to average them. Divergence is information: it tells you which persuasion layer needs market-specific work, which is exactly the signal a bilingual system exists to surface."
+          ]
+        },
+        {
+          title: "Where EN and RU audiences actually diverge",
+          paragraphs: [
+            "The divergence is rarely about vocabulary. It shows up in proof preference, directness tolerance, and authority cues. An English-speaking DTC audience often responds to outcome-led, benefit-forward framing; a Russian-speaking audience frequently weights demonstrated competence and specificity earlier, and reacts against claims that feel inflated.",
+            "CTA tone is the other common fracture point. A confident, imperative CTA that performs in English can read as pushy in Russian, where a slightly more reasoned framing of the same action often converts better. These are persuasion-layer differences, and they are exactly the layer a bilingual system should be testing rather than assuming.",
+            "None of this is a stereotype to apply blindly; it is a hypothesis structure. The point of running both markets inside one measurement frame is to detect these divergences with data and adapt the persuasion layer deliberately, instead of shipping a translated campaign and wondering why one market underperforms."
+          ]
+        },
+        {
+          title: "A staged bilingual rollout sequence",
+          paragraphs: [
+            "Stage one: prove the system in the stronger market until there is a clearly winning angle, proof structure, and page. Stage two: port the winner into the second language as adaptation, not translation, changing only the persuasion layer and re-testing just those changed elements. Stage three: run both in parallel once each is independently validated, sharing the strategy layer and duplicating only the creator layer.",
+            "This sequence is what converts 'two campaigns' into 'one system'. It front-loads learning in one market, transfers it deliberately, and only parallelizes once the expensive part — finding what works — has already been paid for once instead of twice."
+          ]
+        },
+        {
+          title: "Creative production: the part that genuinely doubles",
+          paragraphs: [
+            "Strategy transfers between languages; creator-delivered creative does not. A hook performed by an English-speaking creator cannot be dubbed into Russian and keep its native feel, because native feel is carried by phrasing, rhythm, and cultural reference, not just the words. This is the one place a bilingual system has to accept duplicated cost.",
+            "The right mental model is a shared strategic core with a duplicated creator layer. The offer, the proven angle, the proof structure, the measurement frame, and the funnel logic are written once and reused. The creator pool, the briefs in-language, and the final assets are built per market. Budgeting that explicitly — one strategy investment, two creator investments — prevents the false economy of trying to translate creative and the opposite false economy of rebuilding strategy twice.",
+            "Teams that get this wrong usually fail in one of two directions: they dub creative and watch the second market underperform on weak native feel, or they spin up an entirely independent second-market team that re-discovers everything the first market already proved. The bilingual system exists precisely to avoid both."
+          ]
+        },
+        {
+          title: "A concrete bilingual launch checklist",
+          paragraphs: [
+            "Before parallelizing two languages, the system should be able to answer a short list of questions with evidence rather than assumption. If any answer is a guess, the second market is not ready to scale and parallel spend is premature.",
+            "Working through this list is what turns a vague 'we should do Russian too' into a disciplined rollout. It also makes the cost structure explicit, which is usually where the decision actually gets made."
+          ],
+          bullets: [
+            "Is there a clearly winning angle in the proven market, with data, not opinion?",
+            "Which persuasion-layer elements are hypothesized to differ for the second market?",
+            "Is the creator pipeline staffed natively for the second language, not translated?",
+            "Is there one shared measurement frame so the two markets are comparable?",
+            "Is there a single owner of the commercial brief across both languages?"
+          ]
+        },
+        {
+          title: "The short version",
+          paragraphs: [
+            "Bilingual TikTok is not two budgets. It is one system with an adapted market-facing layer.",
+            "Keep what won. Change the message and the tone. Re-test only what changes conversion — and let one market teach the other instead of paying twice for the same lesson."
+          ]
+        }
+      ],
+      cta: { eyebrow: "From two markets to one system", title: "Multi-Geo Scale adapts a winning system across EN and RU without diluting the message.", body: "Use the service page when bilingual rollout needs message adaptation, not just translation.", primary: "View Multi-Geo Scale" }
+    },
+    creatorWhitelisting: {
+      seo: {
+        title: "Creator Whitelisting on TikTok: What It Is | Buzztm Blog",
+        description: "Creator whitelisting on TikTok explained: what it is, how authorization works, and how it turns creators into controlled paid distribution.",
+        ogTitle: "Creator Whitelisting on TikTok: What It Is and Why It Matters",
+        ogDescription: "Creator whitelisting explained: authorization flow, when to use it, and how it becomes controlled paid distribution.",
+        keywords: "tiktok creator whitelisting, tiktok whitelisting ads, tiktok influencer whitelisting, creator authorization tiktok"
+      },
+      meta: { category: "Paid Media", readTime: "8 min read", published: "2026-05-16" },
+      title: "Creator whitelisting on TikTok: what it is and why it matters",
+      lede: "Whitelisting is the structural foundation for turning creator content into controlled paid distribution. Without it you are paying for reach you do not control and cannot scale on your own terms.",
+      sections: [
+        {
+          title: "What whitelisting actually is",
+          paragraphs: [
+            "Whitelisting is when a creator grants a brand permission to run ads from the creator's own handle. The ad appears to come from the creator, preserving native feel and social proof, but the brand controls the budget, the targeting, and the optimization.",
+            "It differs from Spark Ads in scope. Spark Ads boost a specific existing post. Whitelisting gives broader control: the brand can build new variations and run them from the creator's identity, which makes the creator account a managed paid surface rather than a one-post amplification."
+          ]
+        },
+        {
+          title: "The authorization flow step by step",
+          paragraphs: [
+            "The creator grants access through the TikTok Creator Marketplace or via an authorization code. The brand links the creator's account to its ads account for an agreed period, and the permission scope and duration are defined up front.",
+            "The most common point of failure is a creator who was not briefed in advance. Build the authorization request, the duration, and the renewal expectation into the brief from the start so the launch does not stall on an administrative step that should have been a contract line."
+          ],
+          bullets: [
+            "Access via Creator Marketplace or authorization code",
+            "Duration is fixed and renewed for ongoing campaigns",
+            "Usage rights closed in the contract, not assumed"
+          ]
+        },
+        {
+          title: "Whitelisting vs Spark Ads vs influencer posts",
+          paragraphs: [
+            "An organic influencer post reaches the creator's followers once and then decays. A Spark Ad amplifies one post with paid budget while keeping its social proof. Whitelisting goes further: it makes the creator's handle a durable paid channel the brand can test and scale across audiences.",
+            "These are layers, not competitors. Many brands start with influencer posts to find which creators resonate, move the winners to Spark Ads for amplified social proof, and graduate the strongest into whitelisting for full distribution control."
+          ]
+        },
+        {
+          title: "When whitelisting is justified and when it is not",
+          paragraphs: [
+            "It is justified when creator content already shows organic signal and the goal is to scale it as native advertising under brand control. At that point whitelisting converts a working relationship into a scalable channel.",
+            "It is not needed when there is no proven creator content. Whitelisting amplifies what works; it does not fix weak creative, and paying for distribution control over content that has not earned it is a common waste."
+          ]
+        },
+        {
+          title: "The contract and rights you should not skip",
+          paragraphs: [
+            "Whitelisting touches the creator's identity, so the agreement must cover the permission window, renewal terms, content usage rights, and what happens to active campaigns if the relationship ends. Verbal arrangements here create real exposure.",
+            "Define exclusivity if it matters to the category, and define who owns the variations the brand creates from the creator's handle. The brands that scale whitelisting cleanly are the ones that treated it as a media-rights agreement, not a favor between a brand and a creator."
+          ]
+        },
+        {
+          title: "The operational setup most brands underestimate",
+          paragraphs: [
+            "Whitelisting introduces an operational dependency that one-off influencer posts do not: the brand's paid performance is now partly gated by a creator's account, settings, and continued cooperation. If the creator changes account status, lets authorization lapse, or becomes unresponsive, active campaigns are exposed.",
+            "Mature whitelisting operations build for this: staggered authorization windows so renewals do not all fall at once, documented renewal ownership so it is someone's explicit job, and a fallback plan for moving spend if a creator relationship ends mid-flight. None of this is exotic, but skipping it is how a working whitelisting channel becomes a sudden gap in distribution.",
+            "Treat the creator account as production infrastructure, not a favor. Infrastructure gets monitoring, renewal calendars, and contingency plans; favors get forgotten until they break during a launch."
+          ]
+        },
+        {
+          title: "How whitelisting compounds with the rest of the system",
+          paragraphs: [
+            "Whitelisting is most valuable as the distribution layer on top of a working creative and offer system, not as a standalone tactic. Signal testing finds the angle, UGC production builds the asset, Spark Ads validate it with amplified social proof, and whitelisting scales the winners under brand control as a durable channel.",
+            "Read in that order, whitelisting stops looking like an influencer trick and starts looking like what it is: the mechanism that turns proven creator content into owned, scalable, measurable paid distribution — the difference between renting reach and operating a channel."
+          ]
+        },
+        {
+          title: "Whitelisting economics: what you are actually buying",
+          paragraphs: [
+            "The cost of whitelisting is not just the creator fee; it is the creator fee plus the operational overhead of managing authorization, renewals, and contingency, set against the value of running native-feeling creative as controlled paid distribution at scale. Framed that way, whitelisting is worth it precisely when the content is already proven and the bottleneck is scalable, controllable reach.",
+            "Where it is not worth it: unproven creative, short campaigns that will not run long enough to amortize the setup, or relationships too informal to support the rights and renewal discipline whitelisting requires. The economics only work when the content has earned amplification and the engagement is structured enough to sustain it.",
+            "The strategic value is durability. A boosted post is a moment; a whitelisted, well-governed creator channel is an asset the brand can test, scale, and rely on across launches. The brands that treat whitelisting as infrastructure rather than a one-off get a compounding distribution advantage; the ones that treat it casually get an unreliable channel that breaks at the worst time."
+          ]
+        },
+        {
+          title: "A whitelisting readiness checklist",
+          paragraphs: [
+            "Before authorizing, a brand should be able to confirm a short set of conditions. Missing any of them is usually a sign the relationship should stay at the Spark Ads or organic stage until it matures.",
+            "This is deliberately conservative. Whitelisting touches a creator's identity and the brand's distribution at once, so the bar for entering it should be higher than for a single boosted post."
+          ],
+          bullets: [
+            "The creator content already shows organic commercial signal",
+            "Authorization window, renewal owner, and fallback plan are defined",
+            "Usage rights and exclusivity are closed in a written agreement",
+            "The campaign will run long enough to amortize setup overhead",
+            "The creator understands and has agreed to the operational cadence"
+          ]
+        },
+        {
+          title: "How it becomes managed distribution",
+          paragraphs: [
+            "With whitelisting in place the creator account becomes a managed paid channel: the brand tests audiences, scales the winning posts, and maintains the native look that made the content work organically in the first place.",
+            "That is the difference between a one-off integration and a system where creator content operates as controlled distribution — repeatable, measurable, and owned on the brand's terms rather than rented for a single post."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Turn creators into paid distribution", title: "Creator Whitelisting and Seeding sets up authorization and controlled amplification.", body: "Use the service page when creator content needs to run as native paid media with full account control.", primary: "View Creator Whitelisting" }
+    },
+    algorithm2026: {
+      seo: {
+        title: "TikTok Algorithm 2026: What Brands Must Know | Buzztm",
+        description: "TikTok algorithm 2026: how distribution, interest graphs, and commercial intent signals shifted, and what DTC brands and agencies must know.",
+        ogTitle: "TikTok Algorithm 2026: What Brands Need to Know",
+        ogDescription: "How TikTok's distribution, interest graphs, and commercial intent signals have shifted in 2026 and what it means for brands.",
+        keywords: "tiktok algorithm 2026, how tiktok algorithm works brands, tiktok for you page 2026, tiktok content distribution strategy"
+      },
+      meta: { category: "Strategy", readTime: "9 min read", published: "2026-05-16" },
+      title: "TikTok algorithm 2026: what brands need to know",
+      lede: "The TikTok algorithm in 2026 is less about virality and more about commercial intent. Here is what shifted, why it shifted, and what it means for how brands and agencies build content.",
+      sections: [
+        {
+          title: "The core shift: from reach to intent",
+          paragraphs: [
+            "Distribution used to reward raw retention and engagement. In 2026 commercial-intent signals weigh more heavily in ranking: intentful saves, Shop taps, profile-to-purchase paths, and other downstream actions that indicate a viewer is moving toward a commercial decision rather than just watching.",
+            "For brands this means content without a commercial structure earns less cheap reach than it used to. The platform is increasingly efficient at separating content that entertains from content that moves someone toward an action, and it allocates distribution accordingly."
+          ]
+        },
+        {
+          title: "The interest graph still beats the follower graph",
+          paragraphs: [
+            "TikTok continues to distribute by interest, not by follower count. A large following is a weak predictor of reach; the platform decides distribution per video based on early behavioral signal, not account size.",
+            "What matters is the first three seconds, the match between the content and a behavioral segment, and whether the viewer takes the next commercial step. A small account with a sharp hook and a clear intent path still out-distributes a large account posting unfocused content."
+          ],
+          bullets: [
+            "The 3-second hook decides whether distribution opens",
+            "Followers do not guarantee reach",
+            "Interest-segment fit beats audience size"
+          ]
+        },
+        {
+          title: "Why this change happened",
+          paragraphs: [
+            "The shift is commercial for TikTok itself. As Shop and on-platform conversion mature, the platform's incentive moves from maximizing watch time to maximizing transaction-adjacent behavior, because that is where its revenue increasingly comes from.",
+            "Understanding the why matters for brands: this is not a tweak that will revert. Building for intent signals is building with the platform's economic interest rather than against it, which is a more durable strategy than chasing whatever format is briefly viral."
+          ]
+        },
+        {
+          title: "What this means for creative",
+          paragraphs: [
+            "Creative has to be built for commercial signal, not just views. Strong watch time with no clear CTA in 2026 produces traffic without conversion and scales worse than it did, because the ranking system is now reading for the next action, not just the current one.",
+            "The hook-to-proof-to-page-promise chain matters more than standalone virality. A video that earns attention and then routes that attention toward a clear next step is rewarded more than a video that only earns attention."
+          ]
+        },
+        {
+          title: "How to build for the 2026 algorithm",
+          paragraphs: [
+            "Build launches around intent signals: a clear claim in the hook, proof in the first seconds, and a specific next step. Test on a commercial filter rather than a views filter, and scale the combinations that move a downstream action rather than the ones that merely accumulate reach.",
+            "Practically, that means instrumenting the funnel so you can see which creatives drive saves-with-intent, Shop taps, and qualified actions — and feeding that signal back into creative decisions weekly rather than judging content on the vanity numbers the dashboard surfaces first."
+          ]
+        },
+        {
+          title: "Instrumenting for intent signals in practice",
+          paragraphs: [
+            "Building for intent is only real if you can see intent. That means instrumenting the funnel so creative decisions are made on saves-with-intent, profile-to-Shop movement, qualified actions, and assisted conversions — not on the view and like counts the dashboard surfaces first.",
+            "The operational change is a weekly creative review keyed to downstream signal rather than reach. Each creative is judged on whether it moved a commercially meaningful action, fatigued creatives are retired before frequency damages efficiency, and the next batch is briefed against the angles that produced intent rather than the ones that produced views.",
+            "Brands that win under the 2026 algorithm are not the ones with the most content. They are the ones with the tightest loop between an intent signal and the next creative decision, because the platform is now rewarding exactly the behavior that loop optimizes for."
+          ]
+        },
+        {
+          title: "What this means for agencies and in-house teams",
+          paragraphs: [
+            "For agencies, the shift raises the bar: distribution can no longer be bought with reach-optimized spend against decent-looking content. The deliverable is now a system that produces intent signal and reads it, which is a higher-skill, more operational engagement than 'we make TikToks'.",
+            "For in-house teams, it changes the hiring and tooling question. The valuable capability in 2026 is the ability to connect creative to downstream commercial signal and iterate on it weekly. Teams structured around content volume without that measurement spine will keep producing reach that the algorithm increasingly declines to convert into distribution."
+          ]
+        },
+        {
+          title: "A 2026 content operating model that fits the algorithm",
+          paragraphs: [
+            "The model that fits the 2026 algorithm is a short, repeating loop rather than a content calendar. Brief against intent angles, produce a comparable batch, distribute with conversion-aligned optimization, read downstream signal weekly, retire what fatigues, and re-brief from what produced intent. The loop length matters more than the content volume.",
+            "This is a meaningful shift from the awareness-era model where the goal was simply consistent posting. Consistent posting still has a place, but it is no longer the engine; the engine is the speed at which intent signal becomes the next creative decision. Brands organized around volume without that loop will keep producing reach the platform increasingly declines to convert into distribution.",
+            "The competitive edge in 2026 is operational, not creative-genius-dependent. The brands that win are not the ones with the single best video; they are the ones whose loop between signal and decision is tightest, because the algorithm now rewards exactly what that loop optimizes."
+          ]
+        },
+        {
+          title: "Common misreadings of the 2026 change",
+          paragraphs: [
+            "The most common misreading is that intent weighting means hard-selling. It does not. Aggressive sales content still fails the native bar and gets throttled; the platform rewards native content that also moves people toward an action, which is a harder craft than either pure entertainment or pure selling.",
+            "The second misreading is that follower count finally matters again. It still does not. Distribution remains per-video and interest-driven. A large account with unfocused content still loses to a small account with a sharp hook and a clear intent path. The change rewards commercial structure, not account size, and conflating the two leads brands to invest in the wrong thing."
+          ]
+        },
+        {
+          title: "What does not change",
+          paragraphs: [
+            "Native format still wins. The platform rewarding intent does not mean it rewards ads that look like ads; it means it rewards native content that also moves people. Production polish without native feel still underperforms.",
+            "And the fundamentals hold: a strong offer, a sharp hook, and a page that keeps the promise. The algorithm changed what it optimizes for, not the fact that weak commercial fundamentals cannot be rescued by distribution."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Build for how distribution actually works", title: "Launch Burst aligns creative, paid, and landing to current distribution logic.", body: "Use the service page when the launch needs to be built around commercial intent signals rather than vanity reach.", primary: "View Launch Burst" }
+    },
+    ugcBriefGuide: {
+      seo: {
+        title: "How to Write a UGC Brief Creators Follow | Buzztm Blog",
+        description: "How to write a UGC brief creators follow: hook categories, proof-sequence structure, and CTA logic that produces commercial TikTok creative.",
+        ogTitle: "How to Write a UGC Brief That Creators Actually Follow",
+        ogDescription: "UGC brief structure, hook categories, proof sequences, and CTA logic that produces commercial TikTok creative.",
+        keywords: "ugc brief writing guide, tiktok ugc brief template, how to brief creators tiktok, ugc creative brief"
+      },
+      meta: { category: "Production", readTime: "9 min read", published: "2026-05-16" },
+      title: "How to write a UGC brief that creators actually follow",
+      lede: "Most UGC briefs are either too rigid or too vague. A working brief sets the commercial frame and leaves the creator the freedom to deliver it natively.",
+      sections: [
+        {
+          title: "Why most briefs fail",
+          paragraphs: [
+            "A brief that is too rigid turns the creator into a script reader, and the native feel that justified using UGC in the first place disappears. A brief that is too vague produces content with no commercial structure that cannot be tested or scaled.",
+            "The working brief fixes the commercial frame — the claim, the proof, the CTA — and leaves the delivery to the creator. The brand owns the what; the creator owns the how. Most failed briefs invert that, dictating the how and leaving the commercial what implicit."
+          ]
+        },
+        {
+          title: "Hook categories, not a single hook",
+          paragraphs: [
+            "Do not dictate one hook. Give the creator three or four hook categories and ask for variations in their own voice. Categories produce testable variety without sacrificing the native delivery, and they let the creator find the phrasing that actually sounds like them.",
+            "This also protects the test. If every creator opens with the brand's single dictated line, you learn nothing about which angle works; you only learn whether that one line works. Categories turn the production batch into a genuine hook test."
+          ],
+          bullets: [
+            "Problem/pain: open on a recognizable situation",
+            "Result/transformation: a before-and-after framing",
+            "Counter-intuitive: break an expectation in the first line",
+            "Demonstration: product in action within the first seconds"
+          ]
+        },
+        {
+          title: "The proof-sequence structure",
+          paragraphs: [
+            "After the hook the brief should specify what proof comes next: a demonstration, a result, a testimonial, or a comparison. Leaving the proof step unspecified is where most briefs quietly fail, because creators default to brand explanation, which is the weakest possible proof on cold traffic.",
+            "Proof must appear before company explanation. A cold viewer believes a demonstration far more than a corporate narrative, so the brief should explicitly order the sequence: hook, proof, then context — not hook, company history, then proof nobody waited for."
+          ]
+        },
+        {
+          title: "CTA logic",
+          paragraphs: [
+            "The CTA must be specific and must match the landing page promise. 'Link in bio' is weaker than a product-specific prompt that names the action and the outcome. A mismatch between the CTA and the page is one of the most common reasons UGC traffic converts poorly despite strong creative.",
+            "One obvious next step converts better than several vague ones. The brief should name exactly one action and make the creator say it clearly, rather than listing options the viewer has to choose between."
+          ]
+        },
+        {
+          title: "The 'what not to do' section earns its place",
+          paragraphs: [
+            "A short list of things to avoid removes the most common failure modes faster than long instructions on what to do. Creators read a one-page brief with a clear do-not list; they skim a ten-page document and improvise anyway.",
+            "Typical do-not items: do not open with the brand name, do not read the claim like an ad, do not bury the demonstration, do not end without the specific CTA. Four prohibitions often shape the output more than four pages of positive direction."
+          ]
+        },
+        {
+          title: "The brief format creators actually read",
+          paragraphs: [
+            "A one-page brief with a clear frame beats a multi-page document. Structure it as: commercial claim, hook categories, proof sequence, CTA, and what not to do. Anything longer competes with the creator's attention against the very platform you are briefing them to make content for.",
+            "Attach one or two reference examples that show the structure, not the exact words. References anchor the format expectation without flattening the native voice, which is the balance the entire brief is trying to hold."
+          ]
+        },
+        {
+          title: "A reusable one-page brief template",
+          paragraphs: [
+            "A brief that creators follow fits on one page and reads in the order the content will be made. Top: the single commercial claim, stated plainly. Next: three or four hook categories with one example each, framed as 'in your voice, open with one of these'. Then: the required proof step and its position. Then: the one CTA, with the exact outcome it names. Finally: the short do-not list.",
+            "Everything that does not change the commercial outcome — background, brand history, internal context — either goes in an appendix the creator can ignore or is cut entirely. The brief's job is to constrain the commercial structure and free the delivery, and every extra paragraph that is not doing that is competing with the creator's attention.",
+            "Attach one or two reference clips that demonstrate structure, not script. The references should make the creator think 'I see the shape', not 'I should copy those words'. That single distinction is the difference between a brief that produces testable native content and one that produces eight identical reads of the same line."
+          ]
+        },
+        {
+          title: "Briefing for a batch, not a single video",
+          paragraphs: [
+            "A brief should be written assuming it produces a batch of comparable variants, because that is what makes the production run double as a creative test. Hook categories give angle variety; a fixed proof step and CTA keep the commercial structure constant so the variable being tested is actually the hook.",
+            "When briefs are written one video at a time with bespoke instructions each, the output cannot be compared and the test is lost. Writing the brief as a batch design — same frame, varied hooks — is what connects production to the testing system instead of leaving it as disconnected content creation."
+          ]
+        },
+        {
+          title: "How the brief connects to testing",
+          paragraphs: [
+            "A good brief is also a test design. Because it specifies hook categories rather than one hook, the production batch returns comparable variants you can judge on a commercial filter rather than on which creator happened to perform best.",
+            "That is the quiet payoff: the brief is not just a production document, it is the front end of the creative testing system. Write it that way and the rest of the pipeline gets sharper for free."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Need briefs that produce ad-ready creative", title: "UGC Production for TikTok Ads turns briefs into tested commercial assets.", body: "Use the service page when the bottleneck is creative consistency, not just creator volume.", primary: "View UGC Production" }
+    },
+    tiktokVsReels: {
+      seo: {
+        title: "TikTok vs Instagram Reels for Brand Awareness 2026 | Buzztm",
+        description: "TikTok vs Instagram Reels in 2026: algorithm, audience intent, and where each platform earns its place in a DTC brand-awareness plan.",
+        ogTitle: "TikTok vs Instagram Reels for Brand Awareness in 2026",
+        ogDescription: "Algorithm differences, audience intent, and creative requirements: where TikTok and Reels each earn their place in a DTC media plan.",
+        keywords: "tiktok vs instagram reels 2026, tiktok vs reels for brands, tiktok brand awareness, instagram reels vs tiktok advertising"
+      },
+      meta: { category: "Strategy", readTime: "8 min read", published: "2026-05-16" },
+      title: "TikTok vs Instagram Reels for brand awareness in 2026",
+      lede: "This is not a question of which platform is better. It is a question of which job each platform does in a media plan and where it earns its budget.",
+      sections: [
+        {
+          title: "Algorithm differences that change strategy",
+          paragraphs: [
+            "TikTok distributes more aggressively by interest graph and gives new content a real chance regardless of account size. Reels leans more on the existing connection graph and the broader Instagram ecosystem, where account and network context carry more weight.",
+            "The practical consequence: TikTok is structurally better at discovery of new audiences, while Reels is structurally better at deepening reach with an audience that already has some relationship to the brand or its orbit."
+          ]
+        },
+        {
+          title: "Audience intent is different",
+          paragraphs: [
+            "A TikTok user is more often in a discovery posture and open to something new. A Reels user is more often inside the socially-connected context of Instagram, where content competes with people they already follow.",
+            "Brand awareness on TikTok is built through native creator format that earns a place in discovery. On Reels, brand consistency and a recognizable visual code do more work because the environment is less about discovery and more about reinforcement."
+          ],
+          bullets: [
+            "TikTok: discovery, native format, new audiences",
+            "Reels: reinforcement, brand consistency, familiar audiences"
+          ]
+        },
+        {
+          title: "Creative requirements are not interchangeable",
+          paragraphs: [
+            "Reposting the identical asset to both platforms usually under-serves both. TikTok forgives roughness in exchange for native feel; Reels is more sensitive to brand visual code and production coherence within the Instagram aesthetic.",
+            "The strongest teams produce platform-specific variants from a shared idea rather than one master asset cut for everywhere. The idea travels; the execution should not be assumed to."
+          ]
+        },
+        {
+          title: "Measurement traps when comparing the two",
+          paragraphs: [
+            "Comparing raw view counts across the two platforms is misleading because a view is defined and earned differently on each. A fair comparison holds the downstream objective constant — qualified visits, add-to-cart, or assisted conversions — and reads each platform against that, not against each other's vanity metrics.",
+            "Attribution also differs. TikTok-driven discovery often shows up later in the path than Reels-driven reinforcement, so a last-click view will systematically undervalue the platform doing the discovery work. Plan the measurement before the spend, not after the dashboard disappoints."
+          ]
+        },
+        {
+          title: "Where each platform earns its place",
+          paragraphs: [
+            "TikTok usually deserves the first proving ground for cold discovery and hook testing because it surfaces what resonates fastest with new audiences. Reels is added as a reinforcement and brand-consistency layer against an audience that already has context.",
+            "The question is not either-or. It is sequence and job: which platform proves the angle, which platform compounds it, and how the budget moves between them as the audience warms."
+          ]
+        },
+        {
+          title: "Budget sequencing across the two platforms",
+          paragraphs: [
+            "The useful question is not how to split a fixed budget between TikTok and Reels on day one; it is how budget should move between them as an audience warms. Early, weight discovery: TikTok carries the load of finding which angle resonates with people who do not know the brand. Later, weight reinforcement: Reels compounds that recognition against an audience that now has context.",
+            "A static split ignores the funnel. A sequenced budget treats TikTok as the proving and discovery engine and Reels as the reinforcement layer, and rebalances as the proportion of warm audience grows. The ratio is an output of funnel maturity, not a fixed platform preference set once in a media plan.",
+            "Operationally, that means reviewing the split on the same cadence as the funnel metrics, not annually. Early-stage brands that over-index on reinforcement starve their own discovery; established brands that over-index on discovery keep paying to re-find an audience they already have."
+          ]
+        },
+        {
+          title: "What does not differ between the platforms",
+          paragraphs: [
+            "Both platforms still punish weak fundamentals. A vague offer, a slow hook, or a landing page that breaks the promise fails on TikTok and on Reels equally; the platform differences change distribution mechanics, not whether weak commercial structure can be rescued.",
+            "And native intent matters on both. Reels being more brand-code sensitive does not mean it rewards content that announces itself as an ad; it means the native bar is set with a different aesthetic. The discipline — earn attention natively, then route it to a clear next step — is platform-independent even when the execution is not."
+          ]
+        },
+        {
+          title: "A decision framework instead of a verdict",
+          paragraphs: [
+            "Because the honest answer is 'it depends', the useful output is a decision framework, not a winner. The framework has three inputs: how warm the target audience already is, whether the immediate goal is discovery or reinforcement, and how attribution is set up to credit each platform's actual role.",
+            "Run those three inputs and the allocation usually resolves itself. A cold audience with a discovery goal and discovery-aware attribution points at TikTok. A warm audience with a reinforcement goal and a last-touch model that already over-credits reinforcement points at Reels — but that last clause is a warning, not an endorsement, because the measurement is biased.",
+            "The framework's real value is that it forces the measurement question before the spend. Most TikTok-versus-Reels debates are actually unresolved attribution debates wearing a platform costume, and naming that is what makes the budget decision rational instead of preferential."
+          ]
+        },
+        {
+          title: "Where Buzztm sits in this decision",
+          paragraphs: [
+            "Buzztm's position is platform-honest rather than platform-loyal: TikTok is usually the stronger first proving ground for cold discovery and hook testing because it surfaces resonance fastest, and a validated angle can then be extended to Reels as a reinforcement layer once the audience has context.",
+            "The work is not picking a platform; it is sequencing the channel so the angle is proven where proving is cheapest and compounded where compounding is most efficient. That sequencing decision is exactly what a Signal Sprint is designed to answer before scale budget is committed to either platform."
+          ]
+        },
+        {
+          title: "A simple allocation rule",
+          paragraphs: [
+            "If the goal is finding what resonates with people who do not know the brand, weight TikTok. If the goal is staying present with people who already encountered it, weight Reels. Most DTC plans need both, sequenced rather than split evenly on day one.",
+            "Revisit the split as the funnel matures. Early-stage brands over-index on discovery; established brands over-index on reinforcement. The right ratio is a function of how warm the audience already is, not a fixed platform preference."
+          ]
+        }
+      ],
+      cta: { eyebrow: "Build the channel that earns its place", title: "Signal Sprint pressure-tests the channel before scale budget commits.", body: "Use the service page when the question is which platform deserves the first proving ground.", primary: "View Signal Sprint" }
     }
   },
   footer: {
@@ -1307,7 +2191,7 @@ en.pages.services.packages.body =
   "The service layer now covers strategy, proof, production, paid launch, Spark Ads ops, community proof, Shop campaigns, localization, lead funnels, retargeting, analytics, and market expansion.";
 en.pages.services.seo.title = "TikTok Agency Services | 13 Buzztm Growth Offers";
 en.pages.services.seo.description =
-  "Explore 13 Buzztm service pages for TikTok creative strategy, UGC production, creator whitelisting, Spark Ads ops, comment seeding, TikTok Shop launches, landing localization, lead funnels, retargeting, analytics, and multi-geo rollout.";
+  "Explore 13 Buzztm TikTok services: UGC production, Spark Ads ops, creator whitelisting, TikTok Shop launches, landing localization, and multi-geo rollout.";
 en.pages.services.seo.keywords =
   "tiktok agency services, tiktok creative strategy, ugc production for tiktok ads, creator whitelisting agency, spark ads management, comment seeding service, tiktok shop launch service, landing page localization, tiktok lead generation, retargeting agency, analytics attribution service";
 en.pages.home.seo.keywords +=
@@ -1731,7 +2615,7 @@ const EN_GEO_DETAILS = {
     key: "romania",
     marketName: "Romania",
     seo: {
-      title: "TikTok Agency Romania | Buzztm Growth and Localization Support",
+      title: "TikTok Agency Romania | Buzztm Launch Support",
       description:
         "Buzztm supports Romania-focused TikTok campaigns with creator production, landing adaptation, lead funnels, and multi-market launch planning.",
       ogTitle: "TikTok Agency Romania | Buzztm",
@@ -3013,5 +3897,98 @@ en.pages.services.marketCoverage = {
 };
 en.footer.note =
   "A commercial multi-page Buzztm site with 13 service pages, GEO landing pages, blog coverage, and live first-screen project intake.";
+
+const EN_COMPARE_DETAILS = {
+  agencyVsInhouse: {
+    key: "agencyVsInhouse",
+    seo: {
+      title: "TikTok Agency vs In-House Team | Buzztm",
+      description: "TikTok agency vs in-house team: cost, speed, creative depth, and accountability compared so DTC brands can make the right decision for their growth stage.",
+      ogTitle: "TikTok Agency vs In-House Team: Honest Comparison for DTC Brands",
+      ogDescription: "Cost, speed, creative depth, and accountability compared so DTC brands can make the right TikTok decision.",
+      keywords: "tiktok agency vs inhouse, hire tiktok agency, tiktok in-house team, tiktok marketing agency comparison"
+    },
+    optionA: "TikTok Agency",
+    optionB: "In-House Team",
+    hero: {
+      eyebrow: "Comparison",
+      title: "TikTok agency vs in-house team",
+      body: "The honest version of this comparison does not declare a winner. It maps which option earns its cost at which stage of a brand\\u2019s TikTok growth and what the real trade-offs look like in execution.",
+      stats: [
+        { value: "2–4 weeks", label: "Agency time to first live campaign" },
+        { value: "3–6 months", label: "In-house time to a working system" },
+        { value: "Hybrid", label: "What most scaling brands actually run" }
+      ]
+    },
+    comparison: {
+      eyebrow: "Side by side",
+      title: "Where each option wins and where it costs you",
+      rows: [
+        { factor: "Time to first campaign", optionA: "2–4 weeks from brief to live", optionB: "3–6 months to hire, onboard, and build system" },
+        { factor: "Creator network", optionA: "Existing vetted roster across categories", optionB: "Built from scratch — sourcing takes time and trial" },
+        { factor: "Creative production cost", optionA: "Bundled in retainer or per-project fee", optionB: "Salary + equipment + software + creator fees separate" },
+        { factor: "Platform expertise", optionA: "Current across multiple accounts and categories", optionB: "Dependent on individual hire's experience depth" },
+        { factor: "Multi-geo capability", optionA: "Existing market knowledge and creator relationships", optionB: "Requires additional hires per market or heavy outsourcing" },
+        { factor: "Brand context depth", optionA: "Built over time — limited in first months", optionB: "Embedded from day one — unique advantage" },
+        { factor: "Creative flexibility", optionA: "Limited by brief turnaround and revision cycles", optionB: "Rapid iteration without external coordination" },
+        { factor: "Accountability", optionA: "Contractual and KPI-driven", optionB: "Internal — performance culture dependent" },
+        { factor: "Scalability", optionA: "Scales with scope change, no headcount increase", optionB: "Each new market or channel requires new hire" }
+      ]
+    },
+    agencyCase: {
+      eyebrow: "Decision",
+      title: "When a TikTok agency is the right choice",
+      body: "An agency makes commercial sense when the brand needs results faster than internal hiring allows, when the TikTok channel is not yet proven enough to justify full-time headcount, or when the market is new enough that existing creator relationships and platform experience are more valuable than deep brand familiarity.",
+      items: [
+        "First entry into TikTok as a channel — agency infrastructure is faster than building from zero",
+        "Multi-geo expansion — running creator operations across 3+ markets simultaneously requires existing networks that take years to build internally",
+        "Specific executional gaps — brands with strong internal strategy but weak creator production, or strong organic but weak paid, benefit from targeted agency expertise",
+        "Budget uncertainty — an agency retainer is more adjustable than a full-time hire when spend levels are still being validated"
+      ]
+    },
+    inhouseCase: {
+      eyebrow: "Decision",
+      title: "When an in-house team is the right choice",
+      body: "An in-house team earns its cost when TikTok has become a proven, high-volume, primary growth channel that justifies dedicated headcount. The key word is proven — building an internal team before the channel has demonstrated commercial return at sufficient scale is the most common timing mistake brands make.",
+      items: [
+        "TikTok is already producing above-target ROAS at meaningful spend — the channel is validated and the question is scaling execution, not proving the model",
+        "The brand requires daily creative iteration that cannot be achieved with agency turnaround cycles",
+        "Brand context is so specific — unusual category, niche community, complex product — that outsider ramp-up costs exceed the efficiency gain"
+      ]
+    },
+    hybrid: {
+      eyebrow: "The model most scaling brands use",
+      title: "The hybrid model most scaling brands use",
+      paragraphs: [
+        "The binary agency vs in-house framing is less useful than the hybrid model that most brands operating at meaningful TikTok scale actually use. That model typically looks like this: an internal brand strategist or growth lead owns the commercial brief and performance accountability, while an agency or specialist partners execute creator sourcing, UGC production, and paid media operations.",
+        "This structure avoids the two most common failures: the all-agency model where brand context never gets built, and the all-internal model where the team spends the first year building infrastructure that an agency already has.",
+        "Buzztm operates as the execution partner in that hybrid structure — handling UGC production, Spark Ads operations, and creator whitelisting while the brand team focuses on offer positioning and commercial direction."
+      ]
+    },
+    related: [
+      { key: "launchBurst", title: "Launch Burst", body: "The main Buzztm execution format for creator production, paid launch, and weekly optimization.", link: "View service page" },
+      { key: "ugcProduction", title: "UGC Production for TikTok Ads", body: "Creator scripting, editing, and ad-ready delivery for recurring paid testing.", link: "View service page" },
+      { key: "sparkAdsOps", title: "TikTok Spark Ads Operations", body: "Managed Spark Ads setup, creator-asset amplification, and live optimization.", link: "View service page" }
+    ],
+    faq: {
+      eyebrow: "Comparison FAQ",
+      title: "Common questions about agency vs in-house TikTok",
+      body: "These help qualify which structure fits a brand\\u2019s current growth stage.",
+      items: [
+        { q: "Is an agency or in-house team cheaper for TikTok?", a: "At early and mid stages an agency is usually lower total cost because production, creators, tooling, and expertise are bundled. A full-time in-house team becomes cost-efficient only once TikTok is a proven, high-volume channel that justifies dedicated headcount." },
+        { q: "Can you run a hybrid model with Buzztm?", a: "Yes. The most common structure is an internal owner of brief and performance with Buzztm running creator sourcing, UGC production, Spark Ads, and whitelisting as the execution partner." },
+        { q: "How fast can an agency launch versus hiring in-house?", a: "An agency can typically move from brief to live campaign in 2–4 weeks. Building an in-house team that produces at the same level usually takes 3–6 months of hiring, onboarding, and system building." }
+      ]
+    },
+    cta: {
+      eyebrow: "Get started",
+      title: "Not sure which model fits your stage?",
+      body: "Share where you are with TikTok and what the next 90 days need to produce. We will give a clear read on what structure makes sense — agency, in-house, or hybrid.",
+      primary: "Talk to Buzztm"
+    }
+  }
+};
+
+en.compareDetails = EN_COMPARE_DETAILS;
 
 export default en;

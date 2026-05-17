@@ -12,6 +12,7 @@ import { applySeo } from "./seo";
 import {
   NAV_PAGES,
   buildBlogPostHref,
+  buildCompareHref,
   buildGeoHref,
   buildPageHref,
   buildServiceHref,
@@ -46,7 +47,15 @@ const SERVICE_MEDIA = {
 const BLOG_MEDIA = {
   creativeTesting: caseInfobiz,
   landingSystems: caseEcom,
-  launchSequencing: caseService
+  launchSequencing: caseService,
+  ugcVsBrand: caseEcom,
+  shopLaunchStrategy: buzztmLive,
+  sparkAdsGuide: caseInfobiz,
+  bilingualStrategy: heroCollage,
+  creatorWhitelisting: caseService,
+  algorithm2026: heroCollage,
+  ugcBriefGuide: caseInfobiz,
+  tiktokVsReels: caseEcom
 };
 
 const GEO_MEDIA = {
@@ -71,7 +80,15 @@ const LOCALE_SHORT_LABEL = {
 const POST_SERVICE_MAP = {
   creativeTesting: "signalSprint",
   landingSystems: "launchBurst",
-  launchSequencing: "multiGeoScale"
+  launchSequencing: "multiGeoScale",
+  ugcVsBrand: "ugcProduction",
+  shopLaunchStrategy: "tiktokShopLaunch",
+  sparkAdsGuide: "sparkAdsOps",
+  bilingualStrategy: "multiGeoScale",
+  creatorWhitelisting: "creatorWhitelisting",
+  algorithm2026: "launchBurst",
+  ugcBriefGuide: "ugcProduction",
+  tiktokVsReels: "signalSprint"
 };
 
 const MENU_KEYS = new Set(["services", "blog"]);
@@ -198,6 +215,12 @@ function buildBreadcrumbs({ route, t, routeContent, locale }) {
   if (route.kind === "geo") {
     breadcrumbs.push({ name: t.nav.services, path: buildPageHref("services", locale) });
     breadcrumbs.push({ name: routeContent.hero.title, path: buildGeoHref(route.key, locale) });
+    return breadcrumbs;
+  }
+
+  if (route.kind === "compare") {
+    breadcrumbs.push({ name: t.nav.services, path: buildPageHref("services", locale) });
+    breadcrumbs.push({ name: routeContent.hero.title, path: buildCompareHref(route.key, locale) });
     return breadcrumbs;
   }
 
@@ -1294,10 +1317,179 @@ function ContactPage({ t, locale }) {
   );
 }
 
+function FaqPage({ t, locale }) {
+  const page = t.pages.faq;
+
+  return (
+    <>
+      <PageIntro page={page} locale={locale} />
+
+      {page.groups.map((group) => (
+        <section key={group.title} className="section-block reveal">
+          <SectionHeader eyebrow={group.eyebrow} title={group.title} center />
+          <div className="faq-list">
+            {group.items.map((item) => (
+              <details key={item.q} className="faq-item">
+                <summary>
+                  <span>{item.q}</span>
+                  <span className="faq-symbol">+</span>
+                </summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <section className="section-block reveal">
+        <div className="cta-band">
+          <div>
+            <p className="eyebrow">{page.cta.eyebrow}</p>
+            <h2>{page.cta.title}</h2>
+            <p>{page.cta.body}</p>
+          </div>
+          <a className="btn btn-primary" href={buildPageHref("contact", locale)}>
+            {page.cta.primary}
+          </a>
+        </div>
+      </section>
+    </>
+  );
+}
+
+function ComparePage({ compare, locale }) {
+  return (
+    <>
+      <section className="detail-hero reveal">
+        <div className="detail-hero__copy">
+          <p className="eyebrow eyebrow--strong">{compare.hero.eyebrow}</p>
+          <h1>{compare.hero.title}</h1>
+          <p className="hero-lede">{compare.hero.body}</p>
+
+          <div className="hero-stats">
+            {compare.hero.stats.map((item) => (
+              <div key={item.label} className="stat-card">
+                <strong>{item.value}</strong>
+                <span>{item.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-block reveal">
+        <SectionHeader eyebrow={compare.comparison.eyebrow} title={compare.comparison.title} />
+        <div className="detail-list-card">
+          <table className="compare-table">
+            <thead>
+              <tr>
+                <th>Factor</th>
+                <th>{compare.optionA}</th>
+                <th>{compare.optionB}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {compare.comparison.rows.map((row) => (
+                <tr key={row.factor}>
+                  <th scope="row">{row.factor}</th>
+                  <td>{row.optionA}</td>
+                  <td>{row.optionB}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="section-block reveal">
+        <div className="split-grid">
+          <article className="detail-list-card">
+            <p className="eyebrow">{compare.agencyCase.eyebrow}</p>
+            <h2>{compare.agencyCase.title}</h2>
+            <p>{compare.agencyCase.body}</p>
+            <ul className="coverage-bullets">
+              {compare.agencyCase.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </article>
+          <article className="detail-list-card">
+            <p className="eyebrow">{compare.inhouseCase.eyebrow}</p>
+            <h2>{compare.inhouseCase.title}</h2>
+            <p>{compare.inhouseCase.body}</p>
+            <ul className="coverage-bullets">
+              {compare.inhouseCase.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section className="section-block reveal">
+        <SectionHeader eyebrow={compare.hybrid.eyebrow} title={compare.hybrid.title} />
+        <div className="detail-list-card">
+          {compare.hybrid.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      </section>
+
+      {compare.related?.length ? (
+        <section className="section-block reveal">
+          <SectionHeader eyebrow="Related services" title="Where Buzztm fits in this decision" />
+          <div className="card-grid">
+            {compare.related.map((item) => (
+              <article key={item.key} className="info-card">
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+                <a className="text-link" href={buildServiceHref(item.key, locale)}>
+                  {item.link}
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {compare.faq?.items?.length ? (
+        <section className="section-block reveal">
+          <SectionHeader eyebrow={compare.faq.eyebrow} title={compare.faq.title} body={compare.faq.body} center />
+          <div className="faq-list">
+            {compare.faq.items.map((item) => (
+              <details key={item.q} className="faq-item">
+                <summary>
+                  <span>{item.q}</span>
+                  <span className="faq-symbol">+</span>
+                </summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      <section className="section-block reveal">
+        <div className="cta-band">
+          <div>
+            <p className="eyebrow">{compare.cta.eyebrow}</p>
+            <h2>{compare.cta.title}</h2>
+            <p>{compare.cta.body}</p>
+          </div>
+          <a className="btn btn-primary" href={buildPageHref("contact", locale)}>
+            {compare.cta.primary}
+          </a>
+        </div>
+      </section>
+    </>
+  );
+}
+
 function getRouteContent(t, route) {
   if (route.kind === "page") return t.pages[route.key];
   if (route.kind === "service") return t.serviceDetails[route.key];
   if (route.kind === "geo") return t.geoDetails[route.key];
+  if (route.kind === "compare") return t.compareDetails[route.key];
   return t.blogPosts[route.key];
 }
 
@@ -1321,10 +1513,15 @@ function renderRoute({ route, t, locale }) {
     return <BlogPostPage post={t.blogPosts[route.key]} locale={locale} routeKey={route.key} />;
   }
 
+  if (route.kind === "compare") {
+    return <ComparePage compare={t.compareDetails[route.key]} locale={locale} />;
+  }
+
   if (route.key === "services") return <ServicesPage t={t} locale={locale} />;
   if (route.key === "about") return <AboutPage t={t} locale={locale} />;
   if (route.key === "cases") return <CasesPage t={t} locale={locale} />;
   if (route.key === "blog") return <BlogPage t={t} locale={locale} />;
+  if (route.key === "faq") return <FaqPage t={t} locale={locale} />;
   if (route.key === "contact") return <ContactPage t={t} locale={locale} />;
   return <HomePage t={t} locale={locale} />;
 }

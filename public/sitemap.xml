@@ -41,6 +41,14 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.buzztm.com/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/faq/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/faq/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/faq/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+  <url>
     <loc>https://www.buzztm.com/contact/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/contact/?lang=en" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/contact/?lang=ru" />
@@ -153,6 +161,14 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+  <url>
     <loc>https://www.buzztm.com/geo/tiktok-agency-uae/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/geo/tiktok-agency-uae/?lang=en" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/geo/tiktok-agency-uae/?lang=ru" />
@@ -221,6 +237,70 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/multi-geo-launch-sequencing/?lang=en" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/multi-geo-launch-sequencing/?lang=ru" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/multi-geo-launch-sequencing/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-shop-launch-strategy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-shop-launch-strategy/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-shop-launch-strategy/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-shop-launch-strategy/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-spark-ads-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-spark-ads-guide/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-spark-ads-guide/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-spark-ads-guide/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/bilingual-tiktok-strategy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/bilingual-tiktok-strategy/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/bilingual-tiktok-strategy/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/bilingual-tiktok-strategy/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-creator-whitelisting/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-creator-whitelisting/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-creator-whitelisting/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-creator-whitelisting/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-algorithm-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-algorithm-2026/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-algorithm-2026/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-algorithm-2026/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/ugc-brief-writing-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/ugc-brief-writing-guide/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/ugc-brief-writing-guide/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/ugc-brief-writing-guide/?lang=en" />
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+  </url>
+  <url>
+    <loc>https://www.buzztm.com/blog/tiktok-vs-instagram-reels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.buzztm.com/blog/tiktok-vs-instagram-reels/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.buzztm.com/blog/tiktok-vs-instagram-reels/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.buzztm.com/blog/tiktok-vs-instagram-reels/?lang=en" />
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
   </url>

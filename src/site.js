@@ -6,7 +6,12 @@ export const STATIC_PAGE_PATHS = {
   about: "/about/",
   cases: "/cases/",
   blog: "/blog/",
+  faq: "/faq/",
   contact: "/contact/"
+};
+
+export const COMPARE_DETAIL_PATHS = {
+  agencyVsInhouse: "/compare/tiktok-agency-vs-inhouse/"
 };
 
 export const SERVICE_DETAIL_PATHS = {
@@ -28,7 +33,15 @@ export const SERVICE_DETAIL_PATHS = {
 export const BLOG_POST_PATHS = {
   creativeTesting: "/blog/tiktok-creative-testing/",
   landingSystems: "/blog/localized-landing-systems/",
-  launchSequencing: "/blog/multi-geo-launch-sequencing/"
+  launchSequencing: "/blog/multi-geo-launch-sequencing/",
+  ugcVsBrand: "/blog/tiktok-ugc-vs-brand-content/",
+  shopLaunchStrategy: "/blog/tiktok-shop-launch-strategy/",
+  sparkAdsGuide: "/blog/tiktok-spark-ads-guide/",
+  bilingualStrategy: "/blog/bilingual-tiktok-strategy/",
+  creatorWhitelisting: "/blog/tiktok-creator-whitelisting/",
+  algorithm2026: "/blog/tiktok-algorithm-2026/",
+  ugcBriefGuide: "/blog/ugc-brief-writing-guide/",
+  tiktokVsReels: "/blog/tiktok-vs-instagram-reels/"
 };
 
 export const GEO_DETAIL_PATHS = {
@@ -46,10 +59,16 @@ export const SITEMAP_ROUTES = [
   { path: STATIC_PAGE_PATHS.cases, priority: "0.85", changefreq: "weekly" },
   { path: STATIC_PAGE_PATHS.about, priority: "0.75", changefreq: "monthly" },
   { path: STATIC_PAGE_PATHS.blog, priority: "0.85", changefreq: "weekly" },
+  { path: STATIC_PAGE_PATHS.faq, priority: "0.78", changefreq: "monthly" },
   { path: STATIC_PAGE_PATHS.contact, priority: "0.8", changefreq: "monthly" },
   ...Object.values(SERVICE_DETAIL_PATHS).map((path) => ({
     path,
     priority: "0.8",
+    changefreq: "monthly"
+  })),
+  ...Object.values(COMPARE_DETAIL_PATHS).map((path) => ({
+    path,
+    priority: "0.78",
     changefreq: "monthly"
   })),
   ...Object.values(GEO_DETAIL_PATHS).map((path) => ({
@@ -81,6 +100,12 @@ export function resolveRoute(pathname = "/") {
   for (const [service, path] of Object.entries(SERVICE_DETAIL_PATHS)) {
     if (normalized === path) {
       return { kind: "service", key: service, navKey: "services", path };
+    }
+  }
+
+  for (const [compare, path] of Object.entries(COMPARE_DETAIL_PATHS)) {
+    if (normalized === path) {
+      return { kind: "compare", key: compare, navKey: "services", path };
     }
   }
 
@@ -116,5 +141,10 @@ export function buildBlogPostHref(post, locale) {
 
 export function buildGeoHref(geo, locale) {
   const path = GEO_DETAIL_PATHS[geo] || STATIC_PAGE_PATHS.services;
+  return `${path}?lang=${locale}`;
+}
+
+export function buildCompareHref(compare, locale) {
+  const path = COMPARE_DETAIL_PATHS[compare] || STATIC_PAGE_PATHS.services;
   return `${path}?lang=${locale}`;
 }

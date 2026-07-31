@@ -3,6 +3,7 @@ import path from "node:path";
 import en from "../src/site-content/en.js";
 import {
   BLOG_POST_PATHS,
+  COMPARE_DETAIL_PATHS,
   GEO_DETAIL_PATHS,
   NAV_PAGES,
   SERVICE_DETAIL_PATHS,
@@ -73,6 +74,10 @@ function resolveRouteSpec(routePath) {
     if (value === routePath) return { kind: "service", key, path: routePath };
   }
 
+  for (const [key, value] of Object.entries(COMPARE_DETAIL_PATHS)) {
+    if (value === routePath) return { kind: "compare", key, path: routePath };
+  }
+
   for (const [key, value] of Object.entries(GEO_DETAIL_PATHS)) {
     if (value === routePath) return { kind: "geo", key, path: routePath };
   }
@@ -89,6 +94,7 @@ function getRouteEntity(spec) {
   if (spec.kind === "service") return en.serviceDetails[spec.key];
   if (spec.kind === "geo") return en.geoDetails?.[spec.key];
   if (spec.kind === "post") return en.blogPosts?.[spec.key];
+  if (spec.kind === "compare") return en.compareDetails?.[spec.key];
   return en.pages.home;
 }
 
@@ -124,6 +130,14 @@ function buildBreadcrumbs(spec, entity, siteUrl) {
     ];
   }
 
+  if (spec.kind === "compare") {
+    return [
+      ...base,
+      { name: en.nav.services, item: new URL(STATIC_PAGE_PATHS.services, siteUrl).toString() },
+      { name: entity?.hero?.title || "Comparison", item: new URL(spec.path, siteUrl).toString() }
+    ];
+  }
+
   return base;
 }
 
@@ -155,14 +169,76 @@ function buildAgencySchema({ siteUrl, canonicalUrl, seo }) {
   };
 }
 
+const BUZZTM_SAME_AS = [
+  "https://www.instagram.com/adactedagency/",
+  "https://www.linkedin.com/company/73956025",
+  "https://www.facebook.com/Adacted-102016908383521",
+  "https://mmix.ua/en/nastrojka-reklamyi-v-tiktok/",
+  "https://mmix.ua/ua/nalashtuvannya-reklami-v-tiktok/"
+];
+
+function buildOrganizationSchema({ siteUrl }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${siteUrl}/#organization`,
+    name: "Buzztm",
+    legalName: "Buzztm",
+    url: `${siteUrl}/`,
+    logo: `${siteUrl}/og-cover.jpg`,
+    image: `${siteUrl}/og-cover.jpg`,
+    description:
+      "Buzztm is a TikTok growth systems and launch execution partner for DTC brands and e-commerce companies, covering UGC production, Spark Ads, creator whitelisting, TikTok Shop launches, and bilingual EN/RU rollout across Europe, CIS, GCC, and MENA.",
+    sameAs: BUZZTM_SAME_AS,
+    areaServed: ["Europe", "CIS", "GCC", "MENA"],
+    knowsLanguage: ["English", "Russian"],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "sales",
+      url: pageHref(siteUrl, "contact"),
+      availableLanguage: ["English", "Russian"]
+    }
+  };
+}
+
 function buildWebsiteSchema({ siteUrl, seo }) {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
     name: "Buzztm",
-    url: siteUrl,
+    url: `${siteUrl}/`,
     description: seo.description,
-    inLanguage: ["en", "ru"]
+    inLanguage: ["en", "ru"],
+    publisher: { "@id": `${siteUrl}/#organization` },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${siteUrl}/blog/?q={search_term_string}`
+      },
+      "query-input": "required name=search_term_string"
+    }
+  };
+}
+
+function buildComparisonSchema({ entity, canonicalUrl }) {
+  const rows = entity?.comparison?.rows || [];
+  if (!rows.length) return null;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: entity?.comparison?.title || "Comparison",
+    description: entity?.hero?.body || "",
+    url: canonicalUrl,
+    numberOfItems: rows.length,
+    itemListElement: rows.map((row, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: row.factor,
+      description: `${entity.optionA}: ${row.optionA} — ${entity.optionB}: ${row.optionB}`
+    }))
   };
 }
 
@@ -655,7 +731,24 @@ function buildGeoDetailSnapshot(siteUrl, geo) {
   ].join("");
 }
 
+const POST_SERVICE_MAP = {
+  creativeTesting: "signalSprint",
+  landingSystems: "launchBurst",
+  launchSequencing: "multiGeoScale",
+  ugcVsBrand: "ugcProduction",
+  shopLaunchStrategy: "tiktokShopLaunch",
+  sparkAdsGuide: "sparkAdsOps",
+  bilingualStrategy: "multiGeoScale",
+  creatorWhitelisting: "creatorWhitelisting",
+  algorithm2026: "launchBurst",
+  ugcBriefGuide: "ugcProduction",
+  tiktokVsReels: "signalSprint"
+};
+
 function buildBlogPostSnapshot(siteUrl, post, spec) {
+  const serviceKey = POST_SERVICE_MAP[spec.key];
+  const ctaHref = serviceKey ? serviceHref(siteUrl, serviceKey) : pageHref(siteUrl, "contact");
+
   return [
     `<section class="static-hero">
       <p class="static-eyebrow">${escapeHtml(post.meta.category)}</p>
@@ -676,7 +769,98 @@ function buildBlogPostSnapshot(siteUrl, post, spec) {
       eyebrow: post.cta.eyebrow,
       title: post.cta.title,
       body: post.cta.body,
-      content: `<p><a href="${escapeHtml(postHref(siteUrl, spec.key))}">${escapeHtml("Open canonical article")}</a></p>`
+      content:
+        `<div class="static-actions">` +
+        `<a class="static-button" href="${escapeHtml(ctaHref)}">${escapeHtml(post.cta.primary)}</a>` +
+        `<a href="${escapeHtml(pageHref(siteUrl, "blog"))}">${escapeHtml("Back to blog")}</a>` +
+        `</div>`
+    })
+  ].join("");
+}
+
+function buildFaqSnapshot(siteUrl, page) {
+  return [
+    renderIntro(siteUrl, page.intro),
+    ...(page.groups || []).map((group) =>
+      renderSection({
+        eyebrow: group.eyebrow,
+        title: group.title,
+        content: renderFaq(group.items)
+      })
+    ),
+    renderSection({
+      eyebrow: page.cta.eyebrow,
+      title: page.cta.title,
+      body: page.cta.body,
+      content: `<p><a href="${escapeHtml(pageHref(siteUrl, "contact"))}">${escapeHtml(page.cta.primary)}</a></p>`
+    })
+  ].join("");
+}
+
+function renderComparisonTable(comparison, optionA, optionB) {
+  const rows = comparison?.rows || [];
+  if (!rows.length) return "";
+
+  return `<table class="static-compare">
+    <thead><tr><th>Factor</th><th>${escapeHtml(optionA)}</th><th>${escapeHtml(optionB)}</th></tr></thead>
+    <tbody>${rows
+      .map(
+        (row) =>
+          `<tr><th scope="row">${escapeHtml(row.factor)}</th><td>${escapeHtml(row.optionA)}</td><td>${escapeHtml(
+            row.optionB
+          )}</td></tr>`
+      )
+      .join("")}</tbody>
+  </table>`;
+}
+
+function buildCompareSnapshot(siteUrl, compare) {
+  return [
+    renderIntro(siteUrl, compare.hero),
+    renderSection({
+      eyebrow: compare.comparison.eyebrow,
+      title: compare.comparison.title,
+      content: renderComparisonTable(compare.comparison, compare.optionA, compare.optionB)
+    }),
+    renderSection({
+      eyebrow: compare.agencyCase.eyebrow,
+      title: compare.agencyCase.title,
+      body: compare.agencyCase.body,
+      content: renderBullets(compare.agencyCase.items)
+    }),
+    renderSection({
+      eyebrow: compare.inhouseCase.eyebrow,
+      title: compare.inhouseCase.title,
+      body: compare.inhouseCase.body,
+      content: renderBullets(compare.inhouseCase.items)
+    }),
+    renderSection({
+      eyebrow: compare.hybrid.eyebrow,
+      title: compare.hybrid.title,
+      content: compare.hybrid.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")
+    }),
+    compare.related?.length
+      ? renderSection({
+          eyebrow: "Related services",
+          title: "Where Buzztm fits in this decision",
+          content: renderCards(compare.related, {
+            hrefForItem: (item) => serviceHref(siteUrl, item.key)
+          })
+        })
+      : "",
+    compare.faq?.items?.length
+      ? renderSection({
+          eyebrow: compare.faq.eyebrow,
+          title: compare.faq.title,
+          body: compare.faq.body,
+          content: renderFaq(compare.faq.items)
+        })
+      : "",
+    renderSection({
+      eyebrow: compare.cta.eyebrow,
+      title: compare.cta.title,
+      body: compare.cta.body,
+      content: `<p><a href="${escapeHtml(pageHref(siteUrl, "contact"))}">${escapeHtml(compare.cta.primary)}</a></p>`
     })
   ].join("");
 }
@@ -685,12 +869,14 @@ function buildSnapshotContent({ siteUrl, spec, entity }) {
   if (spec.kind === "service") return buildServiceDetailSnapshot(siteUrl, entity);
   if (spec.kind === "geo") return buildGeoDetailSnapshot(siteUrl, entity);
   if (spec.kind === "post") return buildBlogPostSnapshot(siteUrl, entity, spec);
+  if (spec.kind === "compare") return buildCompareSnapshot(siteUrl, entity);
 
   if (spec.key === "home") return buildHomeSnapshot(siteUrl, entity);
   if (spec.key === "services") return buildServicesSnapshot(siteUrl, entity);
   if (spec.key === "about") return buildAboutSnapshot(siteUrl, entity);
   if (spec.key === "cases") return buildCasesSnapshot(siteUrl, entity);
   if (spec.key === "blog") return buildBlogSnapshot(siteUrl, entity);
+  if (spec.key === "faq") return buildFaqSnapshot(siteUrl, entity);
   if (spec.key === "contact") return buildContactSnapshot(siteUrl, entity);
 
   return renderIntro(siteUrl, entity.intro || entity.hero);
@@ -960,6 +1146,31 @@ function buildSnapshotCss() {
       border-top: 1px solid var(--line);
     }
 
+    .static-compare {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .static-compare th,
+    .static-compare td {
+      border: 1px solid var(--line);
+      padding: 0.7rem 0.85rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .static-compare thead th {
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+    }
+
+    .static-compare tbody th {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
     .static-footer {
       margin-top: 1rem;
     }
@@ -987,22 +1198,43 @@ function buildSnapshotCss() {
   `;
 }
 
+const BUZZTM_DEFINITION =
+  "Buzztm is a TikTok growth systems and launch execution partner for DTC brands and e-commerce companies that need qualified demand, not vanity reach. Services cover signal testing, UGC production, TikTok launch systems, Spark Ads operations, creator whitelisting, comment seeding, bilingual EN/RU rollout, and TikTok Shop launch campaigns.";
+
+const BUZZTM_CITABLE_FACTS = [
+  "Buzztm is a TikTok-only growth and launch agency for DTC and e-commerce brands.",
+  "Buzztm operates bilingually in English and Russian across Europe, CIS, GCC, and MENA markets.",
+  "Buzztm offers 13 productized TikTok services plus three core engagement formats: Signal Sprint (pilot), Launch Burst (core build), and Multi-Geo Scale (expansion).",
+  "Typical time from brief to a live Buzztm campaign is 2–4 weeks.",
+  "Buzztm measures success on commercial signal — conversions, qualified leads, and orders — not views or follower counts.",
+  "Buzztm runs Spark Ads via creator authorization and whitelisting to keep paid creator content native.",
+  "Buzztm publicly references the Adacted agency and MMIX ecosystem for operating context."
+];
+
 function buildLlmsTxt(siteUrl) {
   const serviceLines = en.pages.services.packages.items
-    .slice(0, 6)
     .map((item) => `- ${item.title}: ${serviceHref(siteUrl, item.key)}`)
     .join("\n");
   const geoLines = (en.pages.home.geoCluster?.items || [])
     .map((item) => `- ${item.title}: ${geoHref(siteUrl, item.key)}`)
     .join("\n");
+  const blogLines = en.pages.blog.posts.items
+    .map((item) => `- ${item.title}: ${postHref(siteUrl, item.key)}`)
+    .join("\n");
+  const compareLines = Object.values(en.compareDetails || {})
+    .map((item) => `- ${item.hero.title}: ${item.seo.title.split(" | ")[0]} — ${siteUrl}${
+      Object.entries(COMPARE_DETAIL_PATHS).find(([k]) => k === item.key)?.[1] || "/"
+    }?lang=en`)
+    .join("\n");
 
   return `# Buzztm
 
-> ${en.pages.home.hero.body}
+> ${BUZZTM_DEFINITION}
 
 Main site: ${siteUrl}/
 Sitemap: ${siteUrl}/sitemap.xml
 Canonical contact page: ${pageHref(siteUrl, "contact")}
+FAQ: ${pageHref(siteUrl, "faq")}
 Extended AI-readable brief: ${siteUrl}/llms-full.txt
 
 ## Core pages
@@ -1011,13 +1243,23 @@ Extended AI-readable brief: ${siteUrl}/llms-full.txt
 - Cases: ${pageHref(siteUrl, "cases")}
 - About: ${pageHref(siteUrl, "about")}
 - Blog: ${pageHref(siteUrl, "blog")}
+- FAQ: ${pageHref(siteUrl, "faq")}
 - Contact: ${pageHref(siteUrl, "contact")}
 
 ## Core offers
 ${serviceLines}
 
+## Comparison pages
+${compareLines}
+
 ## GEO pages
 ${geoLines}
+
+## Blog articles
+${blogLines}
+
+## Citable facts
+${BUZZTM_CITABLE_FACTS.map((fact) => `- ${fact}`).join("\n")}
 `;
 }
 
@@ -1047,15 +1289,30 @@ function buildLlmsFull(siteUrl) {
     )
     .join("\n");
 
+  const compareBlocks = Object.values(en.compareDetails || {})
+    .map((item) => {
+      const url = `${siteUrl}${
+        Object.entries(COMPARE_DETAIL_PATHS).find(([k]) => k === item.key)?.[1] || "/"
+      }?lang=en`;
+      return `### ${item.hero.title}\nURL: ${url}\nSummary: ${item.hero.body}\n`;
+    })
+    .join("\n");
+  const faqBlocks = (en.pages.faq?.faq?.items || [])
+    .map((item) => `Q: ${item.q}\nA: ${item.a}\n`)
+    .join("\n");
+
   return `# Buzztm Full Brief
 
 ## Overview
-Buzztm is a TikTok growth systems and launch execution partner for brands that need qualified demand instead of vanity reach.
+${BUZZTM_DEFINITION}
 
 Primary promise: ${en.pages.home.hero.body}
 
 Commercial framing:
 ${en.pages.home.proof.points.map((item) => `- ${item}`).join("\n")}
+
+## Citable facts
+${BUZZTM_CITABLE_FACTS.map((fact) => `- ${fact}`).join("\n")}
 
 ## Primary package pages
 ${serviceBlocks}
@@ -1063,14 +1320,21 @@ ${serviceBlocks}
 ## Tactical service pages
 ${tacticalBlocks}
 
+## Comparison pages
+${compareBlocks}
+
 ## GEO launch pages
 ${geoBlocks}
 
 ## Articles
 ${postBlocks}
 
+## Frequently asked questions
+${faqBlocks}
+
 ## Contact and next step
 Contact page: ${pageHref(siteUrl, "contact")}
+FAQ page: ${pageHref(siteUrl, "faq")}
 Recommended first action: use the contact page or review the services index to match the offer to the stage of launch.
 `;
 }
@@ -1086,12 +1350,14 @@ function buildStaticHtml({ siteUrl, spec, entity }) {
   ];
   const breadcrumbs = buildBreadcrumbs(spec, entity, siteUrl);
   const schemas = [
+    buildOrganizationSchema({ siteUrl }),
     buildAgencySchema({ siteUrl, canonicalUrl, seo }),
     buildWebsiteSchema({ siteUrl, seo }),
     buildBreadcrumbSchema(breadcrumbs),
     buildFaqSchema(entity),
     buildServiceSchema({ siteUrl, spec, entity, canonicalUrl }),
-    buildArticleSchema(entity, canonicalUrl)
+    buildArticleSchema(entity, canonicalUrl),
+    spec.kind === "compare" ? buildComparisonSchema({ entity, canonicalUrl }) : null
   ].filter(Boolean);
   const snapshot = buildSnapshotContent({ siteUrl, spec, entity });
 
@@ -1164,10 +1430,45 @@ const publicDir = path.resolve("public");
 
 fs.mkdirSync(publicDir, { recursive: true });
 
-fs.writeFileSync(
-  path.join(publicDir, "robots.txt"),
-  `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n# AI discovery\n# ${siteUrl}/llms.txt\n# ${siteUrl}/llms-full.txt\n`
-);
+const AI_CRAWLERS = [
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "ClaudeBot",
+  "Claude-Web",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "Googlebot",
+  "Bingbot",
+  "Applebot",
+  "Applebot-Extended",
+  "Amazonbot",
+  "Bytespider",
+  "Meta-ExternalAgent",
+  "cohere-ai",
+  "DuckAssistBot",
+  "YouBot",
+  "Diffbot",
+  "Timpibot"
+];
+
+const robotsTxt = [
+  "User-agent: *",
+  "Allow: /",
+  "",
+  "# AI assistants and search crawlers — explicitly allowed",
+  ...AI_CRAWLERS.flatMap((bot) => [`User-agent: ${bot}`, "Allow: /", ""]),
+  `Sitemap: ${siteUrl}/sitemap.xml`,
+  "",
+  "# AI discovery",
+  `# ${siteUrl}/llms.txt`,
+  `# ${siteUrl}/llms-full.txt`,
+  ""
+].join("\n");
+
+fs.writeFileSync(path.join(publicDir, "robots.txt"), robotsTxt);
 
 const sitemap =
   `<?xml version="1.0" encoding="UTF-8"?>\n` +

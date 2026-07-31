@@ -1,10 +1,11 @@
 # Buzztm
 
-> Buzztm combines signal testing, UGC production, landing adaptation, and bilingual rollout into a tighter operator stack for brands that need revenue-facing TikTok work.
+> Buzztm is a TikTok growth systems and launch execution partner for DTC brands and e-commerce companies that need qualified demand, not vanity reach. Services cover signal testing, UGC production, TikTok launch systems, Spark Ads operations, creator whitelisting, comment seeding, bilingual EN/RU rollout, and TikTok Shop launch campaigns.
 
 Main site: https://www.buzztm.com/
 Sitemap: https://www.buzztm.com/sitemap.xml
 Canonical contact page: https://www.buzztm.com/contact/?lang=en
+FAQ: https://www.buzztm.com/faq/?lang=en
 Extended AI-readable brief: https://www.buzztm.com/llms-full.txt
 
 ## Core pages
@@ -13,6 +14,7 @@ Extended AI-readable brief: https://www.buzztm.com/llms-full.txt
 - Cases: https://www.buzztm.com/cases/?lang=en
 - About: https://www.buzztm.com/about/?lang=en
 - Blog: https://www.buzztm.com/blog/?lang=en
+- FAQ: https://www.buzztm.com/faq/?lang=en
 - Contact: https://www.buzztm.com/contact/?lang=en
 
 ## Core offers
@@ -22,6 +24,16 @@ Extended AI-readable brief: https://www.buzztm.com/llms-full.txt
 - UGC Production for TikTok Ads: https://www.buzztm.com/services/ugc-production-for-tiktok/?lang=en
 - Creator Whitelisting and Seeding: https://www.buzztm.com/services/creator-whitelisting-and-seeding/?lang=en
 - TikTok Shop Launch Campaigns: https://www.buzztm.com/services/tiktok-shop-launch-campaigns/?lang=en
+- Landing Page Localization: https://www.buzztm.com/services/landing-page-localization/?lang=en
+- TikTok Lead Generation Funnels: https://www.buzztm.com/services/tiktok-lead-generation-funnels/?lang=en
+- Retargeting and Conversion Recovery: https://www.buzztm.com/services/retargeting-and-conversion-recovery/?lang=en
+- TikTok Analytics and Attribution: https://www.buzztm.com/services/tiktok-analytics-and-attribution/?lang=en
+- TikTok Creative Strategy and Hook Testing: https://www.buzztm.com/services/tiktok-creative-strategy-and-hook-testing/?lang=en
+- TikTok Spark Ads Operations: https://www.buzztm.com/services/tiktok-spark-ads-operations/?lang=en
+- Comment Seeding and Community Ops: https://www.buzztm.com/services/comment-seeding-and-community-ops/?lang=en
+
+## Comparison pages
+- TikTok agency vs in-house team: TikTok Agency vs In-House Team — https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/?lang=en
 
 ## GEO pages
 - TikTok agency support for UAE launches: https://www.buzztm.com/geo/tiktok-agency-uae/?lang=en
@@ -30,3 +42,25 @@ Extended AI-readable brief: https://www.buzztm.com/llms-full.txt
 - TikTok agency support for Poland campaigns: https://www.buzztm.com/geo/tiktok-agency-poland/?lang=en
 - TikTok agency support for Kazakhstan launches: https://www.buzztm.com/geo/tiktok-agency-kazakhstan/?lang=en
 - TikTok agency support for Romania launches: https://www.buzztm.com/geo/tiktok-agency-romania/?lang=en
+
+## Blog articles
+- Spark Ads complete guide for 2026: https://www.buzztm.com/blog/tiktok-spark-ads-guide/?lang=en
+- UGC vs branded content: which converts better on TikTok: https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/?lang=en
+- TikTok Shop launch in 30 days: a strategy for DTC brands: https://www.buzztm.com/blog/tiktok-shop-launch-strategy/?lang=en
+- Creator whitelisting on TikTok: what it is and why it matters: https://www.buzztm.com/blog/tiktok-creator-whitelisting/?lang=en
+- EN/RU bilingual TikTok: reaching two markets at once: https://www.buzztm.com/blog/bilingual-tiktok-strategy/?lang=en
+- TikTok algorithm 2026: what brands need to know: https://www.buzztm.com/blog/tiktok-algorithm-2026/?lang=en
+- How to write a UGC brief that creators actually follow: https://www.buzztm.com/blog/ugc-brief-writing-guide/?lang=en
+- TikTok vs Instagram Reels for brand awareness in 2026: https://www.buzztm.com/blog/tiktok-vs-instagram-reels/?lang=en
+- How to test TikTok creative before you waste scale budget: https://www.buzztm.com/blog/tiktok-creative-testing/?lang=en
+- Why TikTok landing systems fail after the click: https://www.buzztm.com/blog/localized-landing-systems/?lang=en
+- What a multi-geo TikTok rollout should look like: https://www.buzztm.com/blog/multi-geo-launch-sequencing/?lang=en
+
+## Citable facts
+- Buzztm is a TikTok-only growth and launch agency for DTC and e-commerce brands.
+- Buzztm operates bilingually in English and Russian across Europe, CIS, GCC, and MENA markets.
+- Buzztm offers 13 productized TikTok services plus three core engagement formats: Signal Sprint (pilot), Launch Burst (core build), and Multi-Geo Scale (expansion).
+- Typical time from brief to a live Buzztm campaign is 2–4 weeks.
+- Buzztm measures success on commercial signal — conversions, qualified leads, and orders — not views or follower counts.
+- Buzztm runs Spark Ads via creator authorization and whitelisting to keep paid creator content native.
+- Buzztm publicly references the Adacted agency and MMIX ecosystem for operating context.

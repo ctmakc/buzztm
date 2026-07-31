@@ -1,7 +1,7 @@
 # Buzztm Full Brief
 
 ## Overview
-Buzztm is a TikTok growth systems and launch execution partner for brands that need qualified demand instead of vanity reach.
+Buzztm is a TikTok growth systems and launch execution partner for DTC brands and e-commerce companies that need qualified demand, not vanity reach. Services cover signal testing, UGC production, TikTok launch systems, Spark Ads operations, creator whitelisting, comment seeding, bilingual EN/RU rollout, and TikTok Shop launch campaigns.
 
 Primary promise: Buzztm combines signal testing, UGC production, landing adaptation, and bilingual rollout into a tighter operator stack for brands that need revenue-facing TikTok work.
 
@@ -9,6 +9,15 @@ Commercial framing:
 - The current public stack already includes Adacted and MMIX references.
 - The new site structure makes room for service depth, articles, and future category expansion.
 - The homepage now pushes project intake earlier instead of delaying it behind too much explanation.
+
+## Citable facts
+- Buzztm is a TikTok-only growth and launch agency for DTC and e-commerce brands.
+- Buzztm operates bilingually in English and Russian across Europe, CIS, GCC, and MENA markets.
+- Buzztm offers 13 productized TikTok services plus three core engagement formats: Signal Sprint (pilot), Launch Burst (core build), and Multi-Geo Scale (expansion).
+- Typical time from brief to a live Buzztm campaign is 2–4 weeks.
+- Buzztm measures success on commercial signal — conversions, qualified leads, and orders — not views or follower counts.
+- Buzztm runs Spark Ads via creator authorization and whitelisting to keep paid creator content native.
+- Buzztm publicly references the Adacted agency and MMIX ecosystem for operating context.
 
 ## Primary package pages
 ### Signal Sprint
@@ -102,6 +111,12 @@ URL: https://www.buzztm.com/services/comment-seeding-and-community-ops/?lang=en
 Summary: Support launches with social proof in the comment layer, fast moderation logic, and community cues that improve buyer confidence.
 
 
+## Comparison pages
+### TikTok agency vs in-house team
+URL: https://www.buzztm.com/compare/tiktok-agency-vs-inhouse/?lang=en
+Summary: The honest version of this comparison does not declare a winner. It maps which option earns its cost at which stage of a brand\u2019s TikTok growth and what the real trade-offs look like in execution.
+
+
 ## GEO launch pages
 ### TikTok agency support for UAE launches
 URL: https://www.buzztm.com/geo/tiktok-agency-uae/?lang=en
@@ -129,6 +144,38 @@ Summary: Romania launch work usually needs clearer offer sequencing, localized l
 
 
 ## Articles
+### Spark Ads complete guide for 2026
+URL: https://www.buzztm.com/blog/tiktok-spark-ads-guide/?lang=en
+Summary: Setup, creator authorization, audience structure, and conversion optimization.
+
+### UGC vs branded content: which converts better on TikTok
+URL: https://www.buzztm.com/blog/tiktok-ugc-vs-brand-content/?lang=en
+Summary: Why native creator format usually outperforms brand production on cold acquisition.
+
+### TikTok Shop launch in 30 days: a strategy for DTC brands
+URL: https://www.buzztm.com/blog/tiktok-shop-launch-strategy/?lang=en
+Summary: Creator coordination, offer framing, live commerce, and conversion sequencing.
+
+### Creator whitelisting on TikTok: what it is and why it matters
+URL: https://www.buzztm.com/blog/tiktok-creator-whitelisting/?lang=en
+Summary: Authorization flow, when to use it, and how it becomes controlled paid distribution.
+
+### EN/RU bilingual TikTok: reaching two markets at once
+URL: https://www.buzztm.com/blog/bilingual-tiktok-strategy/?lang=en
+Summary: Reach English and Russian-speaking audiences without splitting budget or message.
+
+### TikTok algorithm 2026: what brands need to know
+URL: https://www.buzztm.com/blog/tiktok-algorithm-2026/?lang=en
+Summary: How distribution, interest graphs, and commercial intent signals have shifted.
+
+### How to write a UGC brief that creators actually follow
+URL: https://www.buzztm.com/blog/ugc-brief-writing-guide/?lang=en
+Summary: Hook categories, proof-sequence structure, and CTA logic for commercial creative.
+
+### TikTok vs Instagram Reels for brand awareness in 2026
+URL: https://www.buzztm.com/blog/tiktok-vs-instagram-reels/?lang=en
+Summary: Algorithm, audience intent, and where each platform earns its place in a media plan.
+
 ### How to test TikTok creative before you waste scale budget
 URL: https://www.buzztm.com/blog/tiktok-creative-testing/?lang=en
 Summary: Use a commercial filter before you scale production and media.
@@ -142,6 +189,39 @@ URL: https://www.buzztm.com/blog/multi-geo-launch-sequencing/?lang=en
 Summary: Move from one proving ground to a repeatable expansion sequence.
 
 
+## Frequently asked questions
+Q: What does Buzztm actually do?
+A: Buzztm is a TikTok growth systems and launch execution partner. The core offer combines signal testing, UGC production, Spark Ads operations, creator whitelisting, and bilingual EN/RU rollout into a commercial-outcome-focused system for DTC brands and e-commerce companies.
+
+Q: Do you work with brands outside of Europe and CIS?
+A: Yes. Buzztm works across Europe, CIS, GCC, and MENA markets. The bilingual EN/RU capability is particularly relevant for brands serving multiple markets simultaneously. Geographic scope is discussed during the initial intake conversation.
+
+Q: Do you produce the UGC in-house or source external creators?
+A: Buzztm works with an external creator network. Creator sourcing, briefing, direction, editing, and asset delivery are all handled by Buzztm as part of the UGC production service. Brands do not need to source or manage creators directly.
+
+Q: What is creator whitelisting and is it included?
+A: Creator whitelisting is the process of authorizing creator posts to run as Spark Ads from the creator's own account, preserving the native feel and social proof. It is available as a standalone service or bundled into production and paid media scopes. See the Creator Whitelisting and Seeding service for details.
+
+Q: Do you manage paid TikTok ads directly?
+A: Yes. Spark Ads operations, campaign structure, audience targeting, and bid optimization are all available as part of the managed service. Brands can either grant Buzztm access to their existing ad account or operate through a managed account structure.
+
+Q: How long does it take to launch a first campaign?
+A: For most brands starting with the Signal Sprint or Launch Burst service, the first creative assets are live within 2–4 weeks of project start. Complex multi-geo launches take longer because creator sourcing and landing page localization run in parallel.
+
+Q: What results should a brand expect in the first 90 days?
+A: Results depend on the starting point, the product category, and the offer. Brands entering TikTok for the first time should expect the first 30 days to produce validated hook data and initial creative performance signals. Conversion and CPA targets become more meaningful in days 30–90 as the algorithm learns and creative is refreshed based on early signal.
+
+Q: Can you run TikTok campaigns in Russian?
+A: Yes. Buzztm has native Russian-language capability across creator briefing, content production, landing page localization, and campaign targeting. EN/RU bilingual launches — where both language markets are activated simultaneously — are one of the core differentiators of the Buzztm stack.
+
+Q: What is the minimum budget to work with Buzztm?
+A: Budget requirements depend on which service fits the brand's current stage. Signal Sprint is designed for brands that want to validate hooks and commercial fit before committing to larger production runs. Contact the team for scope-specific guidance.
+
+Q: How do I get started?
+A: The contact page is the right starting point. Share the brand's current TikTok situation, the category, and what the next 90 days need to produce. The team will respond with a clear read on which service fits the stage and what the onboarding looks like.
+
+
 ## Contact and next step
 Contact page: https://www.buzztm.com/contact/?lang=en
+FAQ page: https://www.buzztm.com/faq/?lang=en
 Recommended first action: use the contact page or review the services index to match the offer to the stage of launch.

@@ -384,15 +384,17 @@ function renderSection({ eyebrow, title, body, content }) {
   </section>`;
 }
 
-function renderCards(items = [], { hrefForItem, fallbackCtaLabel, extraHtml } = {}) {
+function renderCards(items = [], { hrefForItem, fallbackCtaLabel, extraHtml, imageForItem } = {}) {
   if (!items.length) return "";
 
   return `<div class="static-grid">${items
-    .map((item) => {
+    .map((item, index) => {
       const href = hrefForItem ? hrefForItem(item) : "";
       const ctaLabel = item.link || fallbackCtaLabel;
+      const image = imageForItem ? imageForItem(item, index) : null;
 
       return `<article class="static-card">
+        ${image ? `<img class="case-thumb" src="${escapeHtml(image.src)}" width="512" height="512" loading="lazy" decoding="async" alt="${escapeHtml(image.alt)}" />` : ""}
         ${item.label ? `<span class="static-label">${escapeHtml(item.label)}</span>` : ""}
         ${item.category ? `<span class="static-label">${escapeHtml(item.category)}</span>` : ""}
         ${item.title ? `<h3>${escapeHtml(item.title)}</h3>` : ""}
@@ -406,7 +408,7 @@ function renderCards(items = [], { hrefForItem, fallbackCtaLabel, extraHtml } = 
     .join("")}</div>`;
 }
 
-function renderIntro(siteUrl, intro) {
+function renderIntro(siteUrl, intro, { image } = {}) {
   if (!intro) return "";
 
   return `<section class="static-hero">
@@ -415,12 +417,18 @@ function renderIntro(siteUrl, intro) {
     <p class="static-body">${escapeHtml(intro.body)}</p>
     ${renderActionLinks(siteUrl, intro.actions || [])}
     ${renderMetrics(intro.metrics || [])}
+    ${image ? `<img class="hero-visual" src="${escapeHtml(image.src)}" width="512" height="512" loading="eager" decoding="async" alt="${escapeHtml(image.alt)}" />` : ""}
   </section>`;
 }
 
 function buildHomeSnapshot(siteUrl, page) {
   return [
-    renderIntro(siteUrl, page.hero),
+    renderIntro(siteUrl, page.hero, {
+      image: {
+        src: "/assets/stitch/hero-collage.webp",
+        alt: "Creator on a smartphone screen flanked by TikTok-branded creators, representing Buzztm's short-form creative production"
+      }
+    }),
     page.hero?.form?.points?.length
       ? renderSection({
           eyebrow: "Why the first screen matters",
@@ -562,6 +570,12 @@ function buildAboutSnapshot(siteUrl, page) {
   ].join("");
 }
 
+const CASE_CARD_IMAGES = [
+  { src: "/assets/stitch/case-ecom.webp", alt: "Overhead flat-lay of a product launch desk setup used in e-commerce demand-capture campaigns" },
+  { src: "/assets/stitch/case-infobiz.webp", alt: "Analytics dashboard visualizing lead-generation funnel performance and registration growth" },
+  { src: "/assets/stitch/case-service.webp", alt: "Premium interior of a hospitality or clinic space representing geo-targeted local service demand" }
+];
+
 function buildCasesSnapshot(siteUrl, page) {
   return [
     renderIntro(siteUrl, page.intro),
@@ -570,6 +584,7 @@ function buildCasesSnapshot(siteUrl, page) {
       title: page.cases.title,
       body: page.cases.body,
       content: renderCards(page.cases.items, {
+        imageForItem: (_item, index) => CASE_CARD_IMAGES[index],
         extraHtml: (item) =>
           `<p class="static-meta"><strong>${escapeHtml(item.metric)}</strong> ${escapeHtml(item.metricLabel)}</p>`
       })
@@ -1065,6 +1080,15 @@ function buildSnapshotCss() {
       max-width: 14ch;
     }
 
+    .static-hero img.hero-visual {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      border-radius: 16px;
+      margin: 1.1rem 0 0;
+    }
+
     .static-eyebrow,
     .static-label,
     .static-meta {
@@ -1128,6 +1152,15 @@ function buildSnapshotCss() {
 
     .static-card h3 {
       margin: 0.35rem 0 0.45rem;
+    }
+
+    .static-card img.case-thumb {
+      display: block;
+      width: calc(100% + 1.9rem);
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 12px;
+      margin: -0.95rem -0.95rem 0.7rem;
     }
 
     .static-faq {
